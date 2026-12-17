@@ -2,606 +2,272 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="theme-color" content="#ffffff">
-  <meta name="google-site-verification" content="BHa-VvpV51PnZd5FdLUdtTX2AKKadKOePdvKZ110OOc">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact · Start a Brand Project | Unpeel Design</title>
-  <meta name="description" content="Get in touch with Arnaud Boone, freelance brand designer in Ghent. Available for branding, web and motion projects across Belgium. Response within 24 hours.">
-  <meta property="og:title" content="Contact · Start a Brand Project | Unpeel Design">
-  <meta property="og:description" content="Get in touch with Arnaud Boone, freelance brand designer in Ghent. Available for branding, web and motion projects across Belgium. Response within 24 hours.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://unpeeldesign.com/contact">
-  <meta property="og:image" content="https://unpeeldesign.com/uploads/works/GAA3SWx40lK4K0KJKUyyydZEGRM.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Contact · Start a Brand Project | Unpeel Design">
-  <meta name="twitter:description" content="Get in touch with Arnaud Boone, freelance brand designer in Ghent. Available for branding, web and motion projects across Belgium. Response within 24 hours.">
-  <meta name="twitter:image" content="https://unpeeldesign.com/uploads/works/GAA3SWx40lK4K0KJKUyyydZEGRM.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book an intro call · Unpeel Design, Ghent</title>
+  <meta name="description" content="Book an intro call with Unpeel Design, freelance brand designer in Ghent. Tell me about your brand and I reply within 24 hours.">
+  <meta name="theme-color" content="#f8f8f6">
+  <link rel="icon" href="/img/favicon/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="/img/favicon/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/img/favicon/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,700&display=swap" rel="stylesheet">
-  <link rel="icon" href="/uploads/LOGO%20ICON-02%202.jpg">
-  <link rel="stylesheet" href="/styles-v2.css">
-  <style>
-    /* ═══ PAGE PADDING ═══ */
-    .ct-header, .ct-main, .ct-next, .ct-faq { padding-left: 80px; padding-right: 80px; }
-
-    /* ═══ SECTION 1 — HEADER ═══ */
-    .ct-header { padding-top: 120px; padding-bottom: 80px; border-bottom: 1px solid var(--border); }
-    .ct-h1 {
-      font-family: var(--serif);
-      font-size: clamp(48px, 6vw, 88px);
-      line-height: .96; letter-spacing: -.01em;
-      margin: 16px 0 24px;
-    }
-    .ct-sub { font-size: 15px; color: var(--gray); line-height: 1.75; max-width: 580px; margin-bottom: 24px; }
-    .ct-avail-badge {
-      display: inline-flex; align-items: center; gap: 8px;
-      padding: 7px 14px; background: var(--subtle);
-      border: 1px solid var(--border); font-size: 12px; color: var(--ink);
-    }
-    .ct-avail-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--ink); flex-shrink: 0; }
-
-    /* ═══ SECTION 2 — MAIN CONTACT ═══ */
-    .ct-main {
-      padding-top: 80px; padding-bottom: 88px;
-      display: grid; grid-template-columns: 55fr 45fr;
-      gap: 80px; align-items: start;
-      border-bottom: 1px solid var(--border);
-    }
-    /* Left — form */
-    .ct-email-link {
-      font-family: var(--serif);
-      font-size: clamp(18px, 2.5vw, 28px);
-      color: var(--ink); text-decoration: none;
-      border-bottom: 1px solid transparent;
-      transition: border-color .2s; display: inline-block;
-      margin-bottom: 40px; line-height: 1.2;
-    }
-    .ct-email-link:hover { border-color: var(--ink); }
-
-    /* Right — portrait + details */
-    @keyframes ctFromRight { from { opacity: 0; transform: translateX(20px); } to { opacity: 1; transform: none; } }
-    .ct-right { animation: ctFromRight .7s ease .4s both; }
-    .ct-portrait-wrap { display: flex; justify-content: flex-end; margin-bottom: 40px; }
-    .ct-portrait {
-      width: 100%; max-width: 360px; max-height: 480px;
-      object-fit: cover; object-position: center top; display: block;
-    }
-    .ct-details-label { margin-bottom: 20px; }
-    .ct-detail-row {
-      display: flex; justify-content: space-between; align-items: center;
-      padding: 14px 0; border-bottom: 1px solid var(--border);
-    }
-    .ct-detail-row:first-child { border-top: 1px solid var(--border); }
-    .ct-detail-label {
-      font-size: 10px; letter-spacing: .12em; text-transform: uppercase;
-      color: var(--gray); flex-shrink: 0;
-    }
-    .ct-detail-val {
-      font-size: 13px; color: var(--ink); text-decoration: none;
-      text-align: right;
-    }
-    a.ct-detail-val {
-      border-bottom: 1px solid transparent; transition: border-color .2s;
-    }
-    a.ct-detail-val:hover { border-color: var(--ink); }
-    .ct-avail-note {
-      font-size: 12px; color: var(--gray); margin-top: 20px;
-      line-height: 1.6;
-    }
-
-    /* ═══ SECTION 3 — WHAT HAPPENS NEXT ═══ */
-    .ct-next { padding-top: 88px; padding-bottom: 88px; background: var(--subtle); }
-    .ct-next-head { margin-bottom: 52px; }
-    .ct-steps {
-      display: grid; grid-template-columns: repeat(3, 1fr);
-      border: 1px solid var(--border);
-    }
-    .ct-step { padding: 44px 40px; border-right: 1px solid var(--border); }
-    .ct-step:last-child { border-right: none; }
-    .ct-step-num {
-      font-family: var(--serif);
-      font-size: clamp(40px, 4vw, 56px);
-      color: #E8E8E8; line-height: 1; margin-bottom: 20px;
-      display: block;
-    }
-    .ct-step-title { font-size: 15px; font-weight: 500; color: var(--ink); margin-bottom: 10px; }
-    .ct-step-text { font-size: 14px; color: var(--gray); line-height: 1.75; }
-
-    /* ═══ SECTION 4 — FAQ ═══ */
-    .ct-faq { padding-top: 100px; padding-bottom: 100px; }
-    .ct-faq .faq-head { margin-bottom: 56px; }
-    .ct-faq .faq-list { max-width: 760px; }
-
-    /* ═══ SECTION 5 — SOCIALS STRIP ═══ */
-    .ct-socials {
-      border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
-      display: flex;
-    }
-    .ct-social {
-      flex: 1; text-align: center; padding: 28px 24px;
-      border-right: 1px solid var(--border); text-decoration: none;
-      transition: background .2s;
-    }
-    .ct-social:last-child { border-right: none; }
-    .ct-social:hover { background: var(--subtle); }
-    .ct-social-label {
-      font-size: 10px; letter-spacing: .12em; text-transform: uppercase;
-      color: var(--gray); margin-bottom: 8px; display: block;
-    }
-    .ct-social-val {
-      font-size: 13px; color: var(--ink); display: inline-block;
-      border-bottom: 1px solid transparent; transition: border-color .2s;
-    }
-    .ct-social:hover .ct-social-val { border-color: var(--ink); }
-
-    /* ═══ RESPONSIVE ═══ */
-    @media (max-width: 1024px) {
-      .ct-header, .ct-main, .ct-next, .ct-faq { padding-left: 48px; padding-right: 48px; }
-      .ct-main { gap: 56px; }
-    }
-    @media (max-width: 768px) {
-      .ct-header, .ct-main, .ct-next, .ct-faq { padding-left: 24px; padding-right: 24px; }
-      .ct-header { padding-top: 80px; padding-bottom: 48px; }
-      .ct-main { grid-template-columns: 1fr; gap: 56px; padding-top: 56px; padding-bottom: 64px; }
-      .ct-portrait-wrap { justify-content: flex-start; }
-      .ct-portrait {
-        width: 75% !important;
-        height: auto !important;
-        max-width: 75% !important;
-        max-height: none !important;
-        aspect-ratio: 3/4 !important;
-        object-fit: cover !important;
-        object-position: center 15% !important;
-        border-radius: 12px !important;
-        margin-left: 0 !important;
-        margin-right: auto !important;
-        display: block !important;
-      }
-      .ct-next { padding-top: 64px; padding-bottom: 64px; }
-      .ct-steps { grid-template-columns: 1fr; }
-      .ct-step { border-right: none; border-bottom: 1px solid var(--border); }
-      .ct-step:last-child { border-bottom: none; }
-      .ct-faq { padding-top: 64px; padding-bottom: 64px; }
-      .ct-social-label { display: none; }
-      .ct-social { padding: 20px 16px; }
-      /* Direct contact strip — respect page padding */
-      .ct-socials {
-        padding-left: 24px !important;
-        padding-right: 24px !important;
-        width: 100% !important;
-        box-sizing: border-box !important;
-      }
-      .ct-socials > * {
-        padding-left: 0 !important;
-        padding-right: 0 !important;
-        width: 100% !important;
-        box-sizing: border-box !important;
-      }
-    }
-  </style>
-  <link rel="canonical" href="https://unpeeldesign.com/contact">
+  <link rel="preconnect" href="https://api.fontshare.com">
+  <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap" rel="stylesheet">
   <link rel="alternate" hreflang="en" href="https://unpeeldesign.com/contact">
   <link rel="alternate" hreflang="nl-BE" href="https://unpeeldesign.com/nl/contact">
   <link rel="alternate" hreflang="x-default" href="https://unpeeldesign.com/contact">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "How quickly do you respond?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "I respond to every message within 24 hours, usually faster. If you send a message on a weekend, I'll be back in touch on Monday morning at the latest."
+  <link rel="canonical" href="https://unpeeldesign.com/contact">
+  <meta name="robots" content="max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Unpeel Design">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:locale:alternate" content="nl_BE">
+  <meta property="og:title" content="Book an intro call · Unpeel Design, Ghent">
+  <meta property="og:description" content="Book an intro call with Unpeel Design, freelance brand designer in Ghent. Tell me about your brand and I reply within 24 hours.">
+  <meta property="og:url" content="https://unpeeldesign.com/contact">
+  <meta property="og:image" content="https://unpeeldesign.com/img/og/unpeel.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Book an intro call · Unpeel Design, Ghent">
+  <meta name="twitter:description" content="Book an intro call with Unpeel Design, freelance brand designer in Ghent. Tell me about your brand and I reply within 24 hours.">
+  <meta name="twitter:image" content="https://unpeeldesign.com/img/og/unpeel.jpg">
+  <link rel="stylesheet" href="/site.css">
+  <!-- Page change: wait until the page content is in before the new page opens -->
+  <link rel="expect" href="#main" blocking="render">
+  <script>
+    /* Measure the cell grid before first paint so nothing jumps. */
+    (function (d, w) {
+      var h = d.documentElement;
+      h.classList.add('js');
+      var reduce = w.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (!reduce) {
+        h.classList.add('js-motion');
+        w.setTimeout(function () { if (!w.gsap || !w.ScrollTrigger) h.classList.remove('js-motion'); }, 3500);
+        /* Coming from another page of the site (a link or the back button): the page itself
+           opens from the middle, so what is on screen is simply there, without a second animation. */
+        try {
+          var nav = w.performance.getEntriesByType('navigation')[0];
+          var type = nav ? nav.type : '';
+          var fromSite = !!d.referrer && new URL(d.referrer).origin === w.location.origin;
+          if (type !== 'reload' && (type === 'back_forward' || fromSite)) h.classList.add('is-internal');
+        } catch (e) {}
+        /* Every load opens from the middle. Between pages the browser does it (see PAGE CHANGE in the css);
+           on a first visit, a refresh, or in a browser without page transitions, the page does it itself. */
+        var open = function () { h.classList.remove('page-in'); void h.offsetWidth; h.classList.add('page-in'); };
+        if ('onpagereveal' in w) w.addEventListener('pagereveal', function (e) { if (!e.viewTransition) open(); });
+        else open();
+        h.addEventListener('animationend', function (e) { if (e.animationName === 'pageopen') h.classList.remove('page-in'); });
       }
-    },
-    {
-      "@type": "Question",
-      "name": "What information should I include in my message?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "The more context the better, what you're building, who it's for, what your timeline looks like, and roughly when you'd like to start. You don't need to have everything figured out. A rough idea is enough to start a conversation."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do you take on small projects?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Not every project needs to be a full brand system. If you need a focused logo, a landing page, a motion asset or a social media campaign, I'm open to scoped, smaller projects too. Just describe what you need and I'll tell you honestly if it's a good fit."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can I book a call without filling in the form?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Absolutely. If you prefer, send a direct email to design.arnaudboone@gmail.com or reach out via Instagram @unpeel.design. The form is just the easiest way to give me the context I need upfront."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do you work with clients outside Belgium?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. I work remotely with clients across Europe. Everything happens over video call and shared digital tools. If you're based outside Belgium, just reach out. Location is never a barrier."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What if I'm not sure what I need?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "That is completely normal and honestly one of the most common situations I work with. Send me a message describing where you are and what you're trying to achieve. I'll help you figure out the right scope and approach. No commitment needed."
-      }
-    }
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ContactPage",
-  "url": "https://unpeeldesign.com/contact",
-  "name": "Contact · Start a Brand Project | Unpeel Design",
-  "description": "Get in touch with Arnaud Boone, freelance brand designer in Ghent. Response within 24 hours.",
-  "mainEntity": { "@id": "https://unpeeldesign.com/#business" }
-}
-</script>
-  <script src="https://analytics.ahrefs.com/analytics.js" data-key="lHdxi6uilQ7AK1otl88LCA" async></script>
+      var oy = h.style.overflowY; h.style.overflowY = 'scroll';
+      var W = h.clientWidth; h.style.overflowY = oy;
+      var cols = w.matchMedia('(min-width: 1100px)').matches ? 24 : (w.matchMedia('(min-width: 700px)').matches ? 12 : 8);
+      var m = cols === 8 ? 0.5 : 1;
+      var cell = Math.min(72, Math.floor(W / (cols + 2 * m)));
+      h.style.setProperty('--cell', cell + 'px');
+      h.style.setProperty('--mx', Math.round((W - cols * cell) / 2) + 'px');
+    })(document, window);
+  </script>
 </head>
-<body>
+<body id="top">
 
-<div id="cursor"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 16 12"><path d="M0 6h14.5M9 1l5.5 5-5.5 5"/></symbol>
+  <symbol id="home" viewBox="0 0 20 20"><path d="M3 8.6 10 2.6l7 6V17H3z"/></symbol>
+</svg>
 
-<div class="mob-overlay" id="mobOverlay">
-  <button class="mob-close" id="mobClose" aria-label="Close menu">×</button>
-  <a href="/" class="mob-logo-link" aria-label="Unpeel Design, Home">
-    <img src="/uploads/LOGO ICON-02 2.jpg" alt="Unpeel Design" class="mob-logo-img" loading="eager">
-  </a>
-  <ul>
-    <li><a href="/">Home</a></li>
-    <li><a href="/works">Works</a></li>
-    <li><a href="/about">About</a></li>
-    <li><a href="/contact">Contact</a></li>
-  </ul>
-  <div class="lang-toggle mob-lang">
-    <span class="active">EN</span>
-    <a href="/nl/contact">NL</a>
+
+<!-- ═══ HEADER ═══ -->
+<header class="head" id="head">
+  <div class="head__row">
+    <div class="head__start">
+      <a class="head__back pill" href="/" aria-label="Homepage"><svg class="home" aria-hidden="true"><use href="#home"/></svg></a>
+      <p class="head__avail"><span class="live" aria-hidden="true"></span><span class="head__say">Available<span class="head__more"> for projects and freelance work</span></span></p>
+    </div>
+    <nav class="head__nav" aria-label="Main">
+      <a class="pill" href="/projects">Projects</a>
+      <a class="pill" href="/#services">Services</a>
+      <a class="pill" href="/about">About</a>
+    </nav>
+    <div class="head__end">
+      <details class="lang" data-lang>
+        <summary class="lang__btn pill" aria-label="Language: English">EN</summary>
+        <ul class="lang__list">
+          <li><a href="/contact" aria-current="true" lang="en" hreflang="en">English <span class="lang__code">EN</span></a></li>
+          <li><a href="/nl/contact" lang="nl" hreflang="nl">Nederlands <span class="lang__code">NL</span></a></li>
+        </ul>
+      </details>
+      <a class="reserve" href="/contact">
+        <span class="reserve__dot" aria-hidden="true"><svg class="arrow"><use href="#arrow"/></svg></span>
+        <span class="reserve__text"><span class="reserve__title">Reserve your spot</span> <span class="reserve__sub" data-booking>Only 1 spot left this month</span></span>
+      </a>
+      <button class="head__menu pill" type="button" data-menu-open aria-expanded="false" aria-controls="menu">Menu</button>
+    </div>
   </div>
-  <a href="/contact" class="mob-cta">Start a project</a>
+</header>
+
+<!-- ═══ MOBILE MENU ═══ -->
+<div class="menu" id="menu" hidden>
+  <div class="menu__top">
+    <p class="head__avail"><span class="live" aria-hidden="true"></span><span class="head__say">Available<span class="head__more"> for projects and freelance work</span></span></p>
+    <button class="menu__close pill" type="button" data-menu-close>Close</button>
+  </div>
+  <nav class="menu__nav" aria-label="Main">
+    <a href="/">Home</a>
+    <a href="/projects">Projects</a>
+    <a href="/#services">Services</a>
+    <a href="/about">About</a>
+    <a href="/contact" aria-current="page">Contact</a>
+  </nav>
+  <div class="menu__foot">
+    <a class="reserve" href="/contact">
+      <span class="reserve__dot" aria-hidden="true"><svg class="arrow"><use href="#arrow"/></svg></span>
+      <span class="reserve__text"><span class="reserve__title">Reserve your spot</span> <span class="reserve__sub" data-booking>Only 1 spot left this month</span></span>
+    </a>
+    <p class="menu__lang"><a href="/contact" aria-current="true" lang="en" hreflang="en">EN</a> <a href="/nl/contact" lang="nl" hreflang="nl">NL</a></p>
+  </div>
 </div>
 
-<nav>
-  <a href="/" class="nav-logo" aria-label="Unpeel Design, Home">
-    <img src="/uploads/LOGO ICON-02 2.jpg" alt="Unpeel Design" loading="eager">
-  </a>
-  <div class="nav-right">
-    <ul class="nav-links">
-      <li><a href="/">Home</a></li>
-      <li><a href="/works">Works</a></li>
-      <li><a href="/about">About</a></li>
-      <li><a href="/contact">Contact</a></li>
-    </ul>
-    <div class="avail-pill"><span class="avail-dot"></span>Available</div>
-    <div class="lang-toggle">
-      <span class="active">EN</span>
-      <a href="/nl/contact">NL</a>
-    </div>
-    <a href="/contact" class="nav-cta">Start a project</a>
-    <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
-  </div>
-</nav>
+<main id="main">
 
-<main>
-
-<!-- ═══ SECTION 1 — HEADER ═══ -->
-<section class="ct-header">
-  <p class="section-label fade-up">Contact</p>
-  <h1 class="ct-h1 fade-up d1">Let's build<br>something real.</h1>
-  <p class="ct-sub fade-up d2">Looking for branding? <a href="/#packages">Pick a package</a> and I'll take it from there. For anything else (AI video, web design, packaging or something custom), just write me below. I reply within 24 hours.</p>
-  <div class="fade-up d3">
-    <span class="ct-avail-badge"><span class="ct-avail-dot"></span>Currently available for new projects</span>
-  </div>
-</section>
-
-<!-- ═══ SECTION 2 — MAIN CONTACT ═══ -->
-<section class="ct-main">
-
-  <!-- LEFT — FORM -->
-  <div class="ct-left">
-    <a href="mailto:design.arnaudboone@gmail.com" class="ct-email-link fade-up">design.arnaudboone@gmail.com</a>
-
-    <style>
-      .ct-sub a{color:var(--ink);text-decoration:underline;text-underline-offset:3px;}
-      .ct-pkg-chip{display:inline-flex;align-items:center;gap:10px;align-self:flex-start;padding:8px 8px 8px 16px;border:1px solid var(--ink);border-radius:40px;font-size:14px;}
-      .ct-pkg-chip[hidden]{display:none;}
-      .ct-pkg-chip span{font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--gray);}
-      .ct-pkg-chip strong{font-weight:500;}
-      .ct-pkg-chip button{width:24px;height:24px;border-radius:50%;background:var(--subtle);font-size:15px;line-height:1;display:inline-flex;align-items:center;justify-content:center;}
-    </style>
-    <form class="c-form" id="contactForm" action="https://formspree.io/f/xgobvrgy" method="POST" autocomplete="off">
-      <input type="hidden" name="_subject" id="ct-subject" value="New message, Unpeel Design">
-      <input type="hidden" name="package" id="ct-package" value="">
-      <div class="ct-pkg-chip" id="ct-pkg-chip" hidden>
-        <span>Package</span><strong id="ct-pkg-name"></strong>
-        <button type="button" id="ct-pkg-clear" aria-label="Remove package">×</button>
+  <!-- ═══ BOOK AN INTRO CALL: one centred column, a few lines about you, a few questions, one button.
+       For people who would rather not fill in a form, the email address sits right under the title. ═══ -->
+  <section class="ct" data-snap>
+    <div class="ct__grid">
+      <h1 class="h2 ct__title" data-type>Book an intro call.</h1>
+      <div class="ct__mail">
+        <p>Not a fan of forms? Send me an email or give me a call.</p>
+        <div class="ct__pills">
+          <a class="pill" href="mailto:design.arnaudboone@gmail.com">design.arnaudboone@gmail.com</a>
+          <a class="pill" href="tel:+32493547401">+32 493 54 74 01</a>
+        </div>
       </div>
-      <div class="c-field fade-up" style="transition-delay:.10s">
-        <label for="ct-name">Name</label>
-        <input type="text" id="ct-name" name="name" placeholder="Your name" required>
+      <form class="ctform" action="https://formspree.io/f/xgobvrgy" method="POST" data-contact>
+        <input type="hidden" name="_subject" value="New intro call request, Unpeel Design">
+        <fieldset class="ctform__group">
+          <legend class="ctform__q">First, a little about you.</legend>
+          <input class="ctform__line" type="text" name="name" placeholder="Name" aria-label="Name" autocomplete="name" required>
+          <input class="ctform__line" type="email" name="email" placeholder="Email" aria-label="Email" autocomplete="email" required>
+          <input class="ctform__line" type="text" name="company" placeholder="Brand or company name" aria-label="Brand or company name" autocomplete="organization">
+          <input class="ctform__line" type="text" name="website" placeholder="Website (optional)" aria-label="Website (optional)" autocomplete="url">
+        </fieldset>
+        <fieldset class="ctform__group">
+          <legend class="ctform__q">What do you need?</legend>
+          <div class="ctform__chips">
+            <label class="ctform__chip"><input type="checkbox" name="need" value="Brand identity"><span>Brand identity</span></label>
+            <label class="ctform__chip"><input type="checkbox" name="need" value="Web design"><span>Web design</span></label>
+            <label class="ctform__chip"><input type="checkbox" name="need" value="Packaging design"><span>Packaging design</span></label>
+            <label class="ctform__chip"><input type="checkbox" name="need" value="AI video"><span>AI video</span></label>
+            <label class="ctform__chip"><input type="checkbox" name="need" value="Something else"><span>Something else</span></label>
+          </div>
+        </fieldset>
+        <label class="ctform__group">
+          <span class="ctform__q">Tell me about your brand in 2 or 3 sentences.</span>
+          <textarea class="ctform__box" name="message" rows="3" placeholder="Start typing here." required></textarea>
+        </label>
+        <label class="ctform__group">
+          <span class="ctform__q">Which brands or websites feel closest to the look you want?</span>
+          <textarea class="ctform__box" name="look" rows="3" placeholder="Drop any website, Instagram or Pinterest links."></textarea>
+        </label>
+        <label class="ctform__group">
+          <span class="ctform__q">When would you like your brand to be ready?</span>
+          <input class="ctform__box" type="text" name="ready" placeholder="For example: before the opening in March.">
+        </label>
+        <button class="lineblock ctform__send" type="submit"><span>Book a call</span><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></button>
+        <p class="ctform__note" role="status" aria-live="polite">I reply within 24 hours.</p>
+      </form>
+      <div class="ctdone" id="ctdone" tabindex="-1" hidden>
+        <p class="ctdone__title">Thanks, your message is in.</p>
+        <p class="ctdone__text">I’ll get back to you within 24 hours to plan the call.</p>
       </div>
-      <div class="c-field fade-up" style="transition-delay:.15s">
-        <label for="ct-email">Email</label>
-        <input type="email" id="ct-email" name="email" placeholder="your@email.com" required>
+    </div>
+  </section>
+
+  <!-- ═══ GOOD TO KNOW: a few short questions and answers, one open at a time if you like ═══ -->
+  <section class="ctfaq" data-snap>
+    <div class="ctfaq__grid">
+      <h2 class="h2 ctfaq__title" data-type>Good to know.</h2>
+      <div class="ctfaq__list">
+        <details class="faq">
+          <summary><span class="faq__q">How quickly do you reply?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+          <p class="faq__a">Within 24 hours, usually sooner. If you write at the weekend, you hear from me on Monday morning at the latest.</p>
+        </details>
+        <details class="faq">
+          <summary><span class="faq__q">What happens after I send the form?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+          <p class="faq__a">I read your answers and reply with a few questions or a first idea of the scope. If it feels like a good fit, we plan a short intro call about your brand, the timing and the budget. No obligation.</p>
+        </details>
+        <details class="faq">
+          <summary><span class="faq__q">How do I reserve my spot?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+          <p class="faq__a">After the call you get a clear proposal with the price and the planning. A deposit locks your spot in the planning and the work starts. No surprises along the way.</p>
+        </details>
+        <details class="faq">
+          <summary><span class="faq__q">Do you take on small projects?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+          <p class="faq__a">Yes. Not every brand needs a full identity. A logo, a landing page or a single label is welcome too. Tell me what you need and I’ll be honest about whether I’m the right fit.</p>
+        </details>
+        <details class="faq">
+          <summary><span class="faq__q">Do you work outside Belgium?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+          <p class="faq__a">Yes. Most of my clients are in Belgium, but I work with brands across Europe. Calls happen over video and everything else is shared online.</p>
+        </details>
+        <details class="faq">
+          <summary><span class="faq__q">What if I’m not sure what I need yet?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+          <p class="faq__a">That’s completely normal. Tell me where you are and what you’re trying to achieve, and I’ll help you find the right scope.</p>
+        </details>
       </div>
-      <div class="c-field fade-up" style="transition-delay:.20s">
-        <label for="ct-msg">Your message</label>
-        <textarea id="ct-msg" name="message" placeholder="What can I help you with?" rows="5" required></textarea>
-      </div>
-      <div class="fade-up" style="transition-delay:.25s">
-        <button type="submit" class="c-submit">Send message →</button>
-        <p class="c-note" style="margin-top:12px">I respond within 24 hours.</p>
-      </div>
-    </form>
-    <script>
-    (function () {
-      var names = { startup: 'Startup', studio: 'Studio', fullbrand: 'Full Brand' };
-      var name = names[new URLSearchParams(location.search).get('package')];
-      if (!name) return;
-      var chip = document.getElementById('ct-pkg-chip');
-      var input = document.getElementById('ct-package');
-      var subject = document.getElementById('ct-subject');
-      var msg = document.getElementById('ct-msg');
-      document.getElementById('ct-pkg-name').textContent = name;
-      input.value = name;
-      subject.value = 'New ' + name + ' package request, Unpeel Design';
-      msg.placeholder = "Tell me a bit about your brand, and when you'd like to start.";
-      chip.hidden = false;
-      document.getElementById('ct-pkg-clear').addEventListener('click', function () {
-        input.value = '';
-        subject.value = 'New message, Unpeel Design';
-        msg.placeholder = 'What can I help you with?';
-        chip.hidden = true;
-        history.replaceState(null, '', location.pathname);
-      });
-    })();
-    </script>
-
-    <div class="c-success" id="formSuccess" style="display:none;flex-direction:column;gap:12px;padding:48px 0;">
-      <p style="font-family:var(--serif);font-size:clamp(22px,3vw,36px);line-height:1.3;">Message sent.<br>I'll be in touch within 24 hours.</p>
     </div>
-  </div>
-
-  <!-- RIGHT — PORTRAIT + DETAILS -->
-  <div class="ct-right">
-    <div class="ct-portrait-wrap">
-      <img class="ct-portrait" src="/uploads/works/Ewd3Lvi96rp4d2DuWdqZr1v6gg.webp" alt="Arnaud Boone, Unpeel Design" loading="eager">
-    </div>
-
-    <p class="section-label ct-details-label">Direct Contact</p>
-    <div class="ct-detail-row">
-      <span class="ct-detail-label">Email</span>
-      <a href="mailto:design.arnaudboone@gmail.com" class="ct-detail-val">design.arnaudboone@gmail.com</a>
-    </div>
-    <div class="ct-detail-row">
-      <span class="ct-detail-label">Phone</span>
-      <a href="tel:+32493547401" class="ct-detail-val">+32 493 54 74 01</a>
-    </div>
-    <div class="ct-detail-row">
-      <span class="ct-detail-label">Location</span>
-      <span class="ct-detail-val">Ghent, Belgium</span>
-    </div>
-    <div class="ct-detail-row">
-      <span class="ct-detail-label">Instagram</span>
-      <a href="https://www.instagram.com/unpeel.design" target="_blank" rel="noopener" class="ct-detail-val">@unpeel.design</a>
-    </div>
-    <div class="ct-detail-row">
-      <span class="ct-detail-label">LinkedIn</span>
-      <a href="https://www.linkedin.com/in/arnaud-boone-95a8162b6" target="_blank" rel="noopener" class="ct-detail-val">Arnaud Boone</a>
-    </div>
-    <p class="ct-avail-note">Available for projects in Belgium and across Europe. Remote-friendly.</p>
-  </div>
-
-</section>
-
-<!-- ═══ SECTION 3 — WHAT HAPPENS NEXT ═══ -->
-<section class="ct-next">
-  <div class="ct-next-head">
-    <p class="section-label fade-up">What Happens Next</p>
-    <h2 class="section-title fade-up d1">No guesswork. Just a clear next step.</h2>
-  </div>
-  <div class="ct-steps">
-    <div class="ct-step fade-up">
-      <span class="ct-step-num">01</span>
-      <p class="ct-step-title">You send a message</p>
-      <p class="ct-step-text">Fill in the form above with as much detail as you can. The more context you give, the better I can respond.</p>
-    </div>
-    <div class="ct-step fade-up d1">
-      <span class="ct-step-num">02</span>
-      <p class="ct-step-title">I come back within 24 hours</p>
-      <p class="ct-step-text">I'll read your brief carefully and come back with honest thoughts, whether that's a proposed scope, a question or a recommendation.</p>
-    </div>
-    <div class="ct-step fade-up d2">
-      <span class="ct-step-num">03</span>
-      <p class="ct-step-title">We set up a call</p>
-      <p class="ct-step-text">If it feels like a good fit, we schedule a short intro call to align on scope, timeline and budget. No obligation, no pressure.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ═══ SECTION 4 — FAQ ═══ -->
-<section class="ct-faq">
-  <div class="faq-head">
-    <p class="section-label fade-up">FAQ</p>
-    <h2 class="section-title fade-up d1">Before you reach out.</h2>
-  </div>
-  <div class="faq-list">
-
-    <div class="faq-item open">
-      <div class="faq-q" role="button" tabindex="0" aria-expanded="true"><h3>How quickly do you respond?</h3><span class="faq-icon" aria-hidden="true">+</span></div>
-      <div class="faq-ans"><p>I respond to every message within 24 hours, usually faster. If you send a message on a weekend, I'll be back in touch on Monday morning at the latest.</p></div>
-    </div>
-
-    <div class="faq-item">
-      <div class="faq-q" role="button" tabindex="0" aria-expanded="false"><h3>What information should I include in my message?</h3><span class="faq-icon" aria-hidden="true">+</span></div>
-      <div class="faq-ans"><p>The more context the better, what you're building, who it's for, what your timeline looks like, and roughly when you'd like to start. You don't need to have everything figured out. A rough idea is enough to start a conversation.</p></div>
-    </div>
-
-    <div class="faq-item">
-      <div class="faq-q" role="button" tabindex="0" aria-expanded="false"><h3>Do you take on small projects?</h3><span class="faq-icon" aria-hidden="true">+</span></div>
-      <div class="faq-ans"><p>Yes. Not every project needs to be a full brand system. If you need a focused logo, a landing page, a motion asset or a social media campaign, I'm open to scoped, smaller projects too. Just describe what you need and I'll tell you honestly if it's a good fit.</p></div>
-    </div>
-
-    <div class="faq-item">
-      <div class="faq-q" role="button" tabindex="0" aria-expanded="false"><h3>Can I book a call without filling in the form?</h3><span class="faq-icon" aria-hidden="true">+</span></div>
-      <div class="faq-ans"><p>Absolutely. If you prefer, send a direct email to design.arnaudboone@gmail.com or reach out via Instagram @unpeel.design. The form is just the easiest way to give me the context I need upfront.</p></div>
-    </div>
-
-    <div class="faq-item">
-      <div class="faq-q" role="button" tabindex="0" aria-expanded="false"><h3>Do you work with clients outside Belgium?</h3><span class="faq-icon" aria-hidden="true">+</span></div>
-      <div class="faq-ans"><p>Yes. I work remotely with clients across Europe. Everything happens over video call and shared digital tools. If you're based outside Belgium, just reach out. Location is never a barrier.</p></div>
-    </div>
-
-    <div class="faq-item">
-      <div class="faq-q" role="button" tabindex="0" aria-expanded="false"><h3>What if I'm not sure what I need?</h3><span class="faq-icon" aria-hidden="true">+</span></div>
-      <div class="faq-ans"><p>That is completely normal and honestly one of the most common situations I work with. Send me a message describing where you are and what you're trying to achieve. I'll help you figure out the right scope and approach. No commitment needed.</p></div>
-    </div>
-
-  </div>
-</section>
-
-<!-- ═══ SECTION 5 — SOCIALS STRIP ═══ -->
-<div class="ct-socials">
-  <a href="mailto:design.arnaudboone@gmail.com" class="ct-social">
-    <span class="ct-social-label">Email</span>
-    <span class="ct-social-val">design.arnaudboone@gmail.com</span>
-  </a>
-  <a href="https://www.instagram.com/unpeel.design" target="_blank" rel="noopener" class="ct-social">
-    <span class="ct-social-label">Instagram</span>
-    <span class="ct-social-val">@unpeel.design</span>
-  </a>
-  <a href="https://www.linkedin.com/in/arnaud-boone-95a8162b6" target="_blank" rel="noopener" class="ct-social">
-    <span class="ct-social-label">LinkedIn</span>
-    <span class="ct-social-val">Arnaud Boone</span>
-  </a>
-</div>
+  </section>
 
 </main>
 
 <!-- ═══ FOOTER ═══ -->
-<footer data-layout="a">
-  <div class="f-news">
-    <p class="f-news-text">Stay inspired. No spam, ever.</p>
-    <form class="f-news-form" id="newsForm">
-      <input type="email" placeholder="your@email.com" aria-label="Email for newsletter">
-      <button type="submit">Subscribe →</button>
-    </form>
-  </div>
-  <div class="f-main">
-    <div>
-      <img src="/uploads/LOGO ICON-02 2.jpg" alt="Unpeel Design" class="f-logo" loading="eager">
-      <p class="f-tag">Freelance brand designer based in Ghent (Gent), Belgium</p>
-    </div>
-    <div>
-      <p class="f-col-title">Navigate</p>
-      <ul class="f-links">
-        <li><a href="/">Home</a></li>
-        <li><a href="/works">Works</a></li>
-        <li><a href="/about">About</a></li>
-        <li><a href="/contact">Contact</a></li>
-      </ul>
-    </div>
-    <div>
-      <p class="f-col-title">Connect</p>
-      <ul class="f-links">
-        <li><a href="mailto:design.arnaudboone@gmail.com">Email</a></li>
-        <li><a href="tel:+32493547401">+32 493 54 74 01</a></li>
-        <li><a href="https://www.instagram.com/unpeel.design" target="_blank" rel="noopener">Instagram</a></li>
-        <li><a href="https://www.linkedin.com/in/arnaud-boone-95a8162b6" target="_blank" rel="noopener">LinkedIn</a></li>
-        <li><a href="https://share.google/ScGtFEcQbVnz1keGX" target="_blank" rel="noopener">Google Maps</a></li>
-      </ul>
-    </div>
-  </div>
-  <div class="f-bottom">
-    <span>©2026 Unpeel Design · Arnaud Boone</span>
-    <span>BE1036122524</span>
-    <a href="/privacy">Privacy Policy</a>
+<footer class="foot">
+  <div class="foot__grid">
+    <a class="foot__cta" href="/contact">Let’s unpeel your brand.</a>
+    <p class="foot__kicker">Have something in mind?</p>
+    <nav class="foot__nav" aria-label="Footer">
+      <a class="cellink" href="/projects">Projects</a>
+      <a class="cellink" href="/#services">Services</a>
+      <a class="cellink" href="/about">About</a>
+      <a class="cellink" href="/contact" aria-current="page">Contact</a>
+    </nav>
+    <p class="foot__line"><span class="live" aria-hidden="true"></span><span class="head__say">Available<span class="head__more"> for projects and freelance work</span></span></p>
+    <a class="foot__book" href="/contact"><span>Start a project</span><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+    <a class="foot__mark" href="#top" aria-label="Unpeel, back to top">
+      <svg class="mark" viewBox="37.57 68.62 79.44 22.75" aria-hidden="true" data-assemble="foot">
+        <path d="M46.28,86.05c-4.81,0-8.71-3.91-8.71-8.71v-7.98h4.45v7.98c0,2.35,1.91,4.27,4.27,4.27s4.27-1.91,4.27-4.27v-7.98h4.45v7.98c0,4.81-3.91,8.71-8.71,8.71Z"/>
+        <path d="M72.59,85.34h-4.45v-7.98c0-2.35-1.91-4.27-4.27-4.27s-4.27,1.91-4.27,4.27v7.98h-4.45v-7.98c0-4.81,3.91-8.71,8.71-8.71s8.71,3.91,8.71,8.71v7.98Z"/>
+        <path d="M81.47,68.62c-4.81,0-8.71,3.91-8.71,8.71v14.04h4.45v-6.44c1.26.71,2.72,1.12,4.27,1.12,4.81,0,8.71-3.91,8.71-8.71s-3.91-8.71-8.71-8.71ZM81.47,81.61c-2.35,0-4.27-1.91-4.27-4.27s1.91-4.27,4.27-4.27,4.27,1.91,4.27,4.27-1.91,4.27-4.27,4.27Z"/>
+        <path d="M99.15,75.45h-3.86c.7-1.41,2.15-2.38,3.82-2.38v-4.45c-4.81,0-8.71,3.91-8.71,8.71s3.91,8.71,8.71,8.71v-4.45c-1.67,0-3.12-.97-3.82-2.38h3.86v-3.78Z"/>
+        <path d="M108.13,75.45h-3.86c.7-1.41,2.15-2.38,3.82-2.38v-4.45c-4.81,0-8.71,3.91-8.71,8.71s3.91,8.71,8.71,8.71v-4.45c-1.67,0-3.12-.97-3.82-2.38h3.86v-3.78Z"/>
+        <path d="M117.01,86.05c-4.81,0-8.71-3.91-8.71-8.71v-8.7h4.45v8.7c0,2.35,1.91,4.27,4.27,4.27v4.45Z"/>
+      </svg>
+    </a>
+    <p class="foot__legal">
+      <span>© 2026 Unpeel Design</span>
+      <span>Arnaud Boone, Ghent, Belgium</span>
+      <a href="tel:+32493547401">+32 493 54 74 01</a>
+      <span>VAT BE1036122524</span>
+      <a href="/privacy">Privacy</a>
+    </p>
+    <p class="foot__social">
+      <a href="https://www.instagram.com/unpeel.design" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.linkedin.com/in/arnaud-boone-95a8162b6" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://share.google/ScGtFEcQbVnz1keGX" target="_blank" rel="noopener">Google Maps</a>
+    </p>
   </div>
 </footer>
 
-<script src="/script-v2.js"></script>
-
-
-<!-- ═══ COOKIE BANNER ═══ -->
-<div id="cookieBanner" style="display:none;position:fixed;bottom:0;left:0;right:0;background:#111111;color:#fff;padding:20px 80px;z-index:9998;align-items:center;justify-content:space-between;gap:24px;transform:translateY(100%);transition:transform 400ms ease;">
-  <p style="font-size:13px;line-height:1.6;margin:0;flex:1;">We use cookies to improve your experience and analyse site traffic. <a href="/privacy" style="color:#fff;text-underline-offset:3px;">Learn more</a></p>
-  <div style="display:flex;gap:8px;flex-shrink:0;">
-    <button id="cookieAccept" style="background:#fff;color:#111;border:none;padding:10px 24px;font-size:12px;letter-spacing:.06em;cursor:pointer;font-family:inherit;transition:background .2s;">Accept all</button>
-    <button id="cookieDecline" style="background:transparent;color:#fff;border:1px solid rgba(255,255,255,.3);padding:10px 24px;font-size:12px;letter-spacing:.06em;cursor:pointer;font-family:inherit;transition:border-color .2s;">Decline</button>
+<!-- ═══ COOKIES: a small note at the bottom left. Google Analytics only loads after "Accept". ═══ -->
+<div class="cookie" data-cookie hidden role="region" aria-label="Cookies">
+  <p class="cookie__text">This site uses cookies to measure visits. <a href="/privacy">Privacy</a></p>
+  <div class="cookie__btns">
+    <button class="pill cookie__yes" type="button" data-cookie-yes>Accept</button>
+    <button class="pill" type="button" data-cookie-no>No thanks</button>
   </div>
 </div>
-<style>
-  @media(max-width:768px){
-    #cookieBanner{padding:20px 24px!important;flex-direction:column!important;align-items:flex-start!important;}
-    #cookieBanner>div{display:flex;width:100%;gap:8px;}
-    #cookieBanner button{flex:1;}
-  }
-  #cookieAccept:hover{background:#E8E8E8!important;}
-  #cookieDecline:hover{border-color:#fff!important;}
-</style>
-<script>
-(function(){
-  var banner  = document.getElementById('cookieBanner');
-  var accept  = document.getElementById('cookieAccept');
-  var decline = document.getElementById('cookieDecline');
 
-  function loadGoogleAnalytics() {
-    var s = document.createElement('script');
-    s.async = true;
-    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-295D1F09W3';
-    document.head.appendChild(s);
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-295D1F09W3');
-  }
-
-  function hideBanner() {
-    banner.style.transform  = 'translateY(100%)';
-    banner.style.transition = 'transform 400ms ease';
-    setTimeout(function(){ banner.style.display = 'none'; }, 400);
-  }
-
-  function showBanner() {
-    banner.style.display = 'flex';
-    requestAnimationFrame(function(){
-      requestAnimationFrame(function(){ banner.style.transform = 'translateY(0)'; });
-    });
-  }
-
-  /* On every page load — check stored consent */
-  var consent = localStorage.getItem('unpeel_cookie_consent');
-  if (consent === 'accepted') {
-    loadGoogleAnalytics();
-  } else if (!consent) {
-    setTimeout(function(){ showBanner(); }, 1000);
-  }
-
-  accept.addEventListener('click', function(){
-    localStorage.setItem('unpeel_cookie_consent', 'accepted');
-    loadGoogleAnalytics();
-    hideBanner();
-  });
-
-  decline.addEventListener('click', function(){
-    localStorage.setItem('unpeel_cookie_consent', 'declined');
-    hideBanner();
-  });
-})();
-</script>
-
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.26/dist/lenis.min.js"></script>
+<script src="/site.js"></script>
 </body>
 </html>

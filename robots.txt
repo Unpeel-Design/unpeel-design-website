@@ -1,11 +1,8 @@
-# robots.txt — Unpeel Design (unpeeldesign.com)
+# robots.txt · Unpeel Design (unpeeldesign.com)
 User-agent: *
 Allow: /
 
-# Disallow legacy / non-production pages
-Disallow: /index-v1.html
-
-# AI / GEO crawlers — explicitly welcome (Generative Engine Optimization)
+# AI / GEO crawlers: explicitly welcome
 User-agent: GPTBot
 Allow: /
 

@@ -2,614 +2,272 @@
 <html lang="nl">
 <head>
   <meta charset="UTF-8">
-  <meta name="theme-color" content="#ffffff">
-  <meta name="google-site-verification" content="BHa-VvpV51PnZd5FdLUdtTX2AKKadKOePdvKZ110OOc">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact · Start je Brand Project in Gent | Unpeel</title>
-  <meta name="description" content="Zin om samen te werken? Neem contact op met brand designer Arnaud Boone in Gent. Vertel over je project en je krijgt binnen 24 uur een eerlijk antwoord.">
-  <meta property="og:title" content="Contact · Start je Brand Project in Gent | Unpeel">
-  <meta property="og:description" content="Zin om samen te werken? Neem contact op met brand designer Arnaud Boone in Gent. Vertel over je project en je krijgt binnen 24 uur een eerlijk antwoord.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://unpeeldesign.com/nl/contact">
-  <meta property="og:image" content="https://unpeeldesign.com/uploads/works/GAA3SWx40lK4K0KJKUyyydZEGRM.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Contact · Start je Brand Project in Gent | Unpeel">
-  <meta name="twitter:description" content="Zin om samen te werken? Neem contact op met brand designer Arnaud Boone in Gent. Vertel over je project en je krijgt binnen 24 uur een eerlijk antwoord.">
-  <meta name="twitter:image" content="https://unpeeldesign.com/uploads/works/GAA3SWx40lK4K0KJKUyyydZEGRM.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plan een kennismakingsgesprek · Unpeel Design, Gent</title>
+  <meta name="description" content="Plan een kennismakingsgesprek met Unpeel Design, freelance brand designer in Gent. Vertel me over je merk, ik antwoord binnen 24 uur.">
+  <meta name="theme-color" content="#f8f8f6">
+  <link rel="icon" href="/img/favicon/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="/img/favicon/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/img/favicon/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,700&display=swap" rel="stylesheet">
-  <link rel="icon" href="/uploads/LOGO%20ICON-02%202.jpg">
-  <link rel="stylesheet" href="/styles-v2.css">
-  <style>
-    /* ═══ PAGE PADDING ═══ */
-    .ct-header, .ct-main, .ct-next, .ct-faq { padding-left: 80px; padding-right: 80px; }
-
-    /* ═══ SECTION 1 — HEADER ═══ */
-    .ct-header { padding-top: 120px; padding-bottom: 80px; border-bottom: 1px solid var(--border); }
-    .ct-h1 {
-      font-family: var(--serif);
-      font-size: clamp(48px, 6vw, 88px);
-      line-height: .96; letter-spacing: -.01em;
-      margin: 16px 0 24px;
-    }
-    .ct-sub { font-size: 15px; color: var(--gray); line-height: 1.75; max-width: 580px; margin-bottom: 24px; }
-    .ct-avail-badge {
-      display: inline-flex; align-items: center; gap: 8px;
-      padding: 7px 14px; background: var(--subtle);
-      border: 1px solid var(--border); font-size: 12px; color: var(--ink);
-    }
-    .ct-avail-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--ink); flex-shrink: 0; }
-
-    /* ═══ SECTION 2 — MAIN CONTACT ═══ */
-    .ct-main {
-      padding-top: 80px; padding-bottom: 88px;
-      display: grid; grid-template-columns: 55fr 45fr;
-      gap: 80px; align-items: start;
-      border-bottom: 1px solid var(--border);
-    }
-    /* Left — form */
-    .ct-email-link {
-      font-family: var(--serif);
-      font-size: clamp(18px, 2.5vw, 28px);
-      color: var(--ink); text-decoration: none;
-      border-bottom: 1px solid transparent;
-      transition: border-color .2s; display: inline-block;
-      margin-bottom: 40px; line-height: 1.2;
-    }
-    .ct-email-link:hover { border-color: var(--ink); }
-
-    /* Right — portrait + details */
-    @keyframes ctFromRight { from { opacity: 0; transform: translateX(20px); } to { opacity: 1; transform: none; } }
-    .ct-right { animation: ctFromRight .7s ease .4s both; }
-    .ct-portrait-wrap { display: flex; justify-content: flex-end; margin-bottom: 40px; }
-    .ct-portrait {
-      width: 100%; max-width: 360px; max-height: 480px;
-      object-fit: cover; object-position: center top; display: block;
-    }
-    .ct-details-label { margin-bottom: 20px; }
-    .ct-detail-row {
-      display: flex; justify-content: space-between; align-items: center;
-      padding: 14px 0; border-bottom: 1px solid var(--border);
-    }
-    .ct-detail-row:first-child { border-top: 1px solid var(--border); }
-    .ct-detail-label {
-      font-size: 10px; letter-spacing: .12em; text-transform: uppercase;
-      color: var(--gray); flex-shrink: 0;
-    }
-    .ct-detail-val {
-      font-size: 13px; color: var(--ink); text-decoration: none;
-      text-align: right;
-    }
-    a.ct-detail-val {
-      border-bottom: 1px solid transparent; transition: border-color .2s;
-    }
-    a.ct-detail-val:hover { border-color: var(--ink); }
-    .ct-avail-note {
-      font-size: 12px; color: var(--gray); margin-top: 20px;
-      line-height: 1.6;
-    }
-
-    /* ═══ SECTION 3 — WHAT HAPPENS NEXT ═══ */
-    .ct-next { padding-top: 88px; padding-bottom: 88px; background: var(--subtle); }
-    .ct-next-head { margin-bottom: 52px; }
-    .ct-steps {
-      display: grid; grid-template-columns: repeat(3, 1fr);
-      border: 1px solid var(--border);
-    }
-    .ct-step { padding: 44px 40px; border-right: 1px solid var(--border); }
-    .ct-step:last-child { border-right: none; }
-    .ct-step-num {
-      font-family: var(--serif);
-      font-size: clamp(40px, 4vw, 56px);
-      color: #E8E8E8; line-height: 1; margin-bottom: 20px;
-      display: block;
-    }
-    .ct-step-title { font-size: 15px; font-weight: 500; color: var(--ink); margin-bottom: 10px; }
-    .ct-step-text { font-size: 14px; color: var(--gray); line-height: 1.75; }
-
-    /* ═══ SECTION 4 — FAQ ═══ */
-    .ct-faq { padding-top: 100px; padding-bottom: 100px; }
-    .ct-faq .faq-head { margin-bottom: 56px; }
-    .ct-faq .faq-list { max-width: 760px; }
-
-    /* ═══ SECTION 5 — SOCIALS STRIP ═══ */
-    .ct-socials {
-      border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
-      display: flex;
-    }
-    .ct-social {
-      flex: 1; text-align: center; padding: 28px 24px;
-      border-right: 1px solid var(--border); text-decoration: none;
-      transition: background .2s;
-    }
-    .ct-social:last-child { border-right: none; }
-    .ct-social:hover { background: var(--subtle); }
-    .ct-social-label {
-      font-size: 10px; letter-spacing: .12em; text-transform: uppercase;
-      color: var(--gray); margin-bottom: 8px; display: block;
-    }
-    .ct-social-val {
-      font-size: 13px; color: var(--ink); display: inline-block;
-      border-bottom: 1px solid transparent; transition: border-color .2s;
-    }
-    .ct-social:hover .ct-social-val { border-color: var(--ink); }
-
-    /* ═══ RESPONSIVE ═══ */
-    @media (max-width: 1024px) {
-      .ct-header, .ct-main, .ct-next, .ct-faq { padding-left: 48px; padding-right: 48px; }
-      .ct-main { gap: 56px; }
-    }
-    @media (max-width: 768px) {
-      .ct-header, .ct-main, .ct-next, .ct-faq { padding-left: 24px; padding-right: 24px; }
-      .ct-header { padding-top: 80px; padding-bottom: 48px; }
-      .ct-main { grid-template-columns: 1fr; gap: 56px; padding-top: 56px; padding-bottom: 64px; }
-      .ct-portrait-wrap { justify-content: flex-start; }
-      .ct-portrait {
-        width: 75% !important;
-        height: auto !important;
-        max-width: 75% !important;
-        max-height: none !important;
-        aspect-ratio: 3/4 !important;
-        object-fit: cover !important;
-        object-position: center 15% !important;
-        border-radius: 12px !important;
-        margin-left: 0 !important;
-        margin-right: auto !important;
-        display: block !important;
-      }
-      .ct-next { padding-top: 64px; padding-bottom: 64px; }
-      .ct-steps { grid-template-columns: 1fr; }
-      .ct-step { border-right: none; border-bottom: 1px solid var(--border); }
-      .ct-step:last-child { border-bottom: none; }
-      .ct-faq { padding-top: 64px; padding-bottom: 64px; }
-      .ct-social-label { display: none; }
-      .ct-social { padding: 20px 16px; }
-      /* Direct contact strip — respect page padding */
-      .ct-socials {
-        padding-left: 24px !important;
-        padding-right: 24px !important;
-        width: 100% !important;
-        box-sizing: border-box !important;
-      }
-      .ct-socials > * {
-        padding-left: 0 !important;
-        padding-right: 0 !important;
-        width: 100% !important;
-        box-sizing: border-box !important;
-      }
-    }
-  </style>
-  <link rel="canonical" href="https://unpeeldesign.com/nl/contact">
+  <link rel="preconnect" href="https://api.fontshare.com">
+  <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap" rel="stylesheet">
   <link rel="alternate" hreflang="en" href="https://unpeeldesign.com/contact">
   <link rel="alternate" hreflang="nl-BE" href="https://unpeeldesign.com/nl/contact">
   <link rel="alternate" hreflang="x-default" href="https://unpeeldesign.com/contact">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Hoe snel antwoord je?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Ik antwoord op elk bericht binnen 24 uur, meestal sneller. Stuur je een bericht in het weekend, dan hoor je ten laatste maandagochtend van mij."
+  <link rel="canonical" href="https://unpeeldesign.com/nl/contact">
+  <meta name="robots" content="max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Unpeel Design">
+  <meta property="og:locale" content="nl_BE">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:title" content="Plan een kennismakingsgesprek · Unpeel Design, Gent">
+  <meta property="og:description" content="Plan een kennismakingsgesprek met Unpeel Design, freelance brand designer in Gent. Vertel me over je merk, ik antwoord binnen 24 uur.">
+  <meta property="og:url" content="https://unpeeldesign.com/nl/contact">
+  <meta property="og:image" content="https://unpeeldesign.com/img/og/unpeel.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Plan een kennismakingsgesprek · Unpeel Design, Gent">
+  <meta name="twitter:description" content="Plan een kennismakingsgesprek met Unpeel Design, freelance brand designer in Gent. Vertel me over je merk, ik antwoord binnen 24 uur.">
+  <meta name="twitter:image" content="https://unpeeldesign.com/img/og/unpeel.jpg">
+  <link rel="stylesheet" href="/site.css">
+  <!-- Page change: wait until the page content is in before the new page opens -->
+  <link rel="expect" href="#main" blocking="render">
+  <script>
+    /* Measure the cell grid before first paint so nothing jumps. */
+    (function (d, w) {
+      var h = d.documentElement;
+      h.classList.add('js');
+      var reduce = w.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (!reduce) {
+        h.classList.add('js-motion');
+        w.setTimeout(function () { if (!w.gsap || !w.ScrollTrigger) h.classList.remove('js-motion'); }, 3500);
+        /* Coming from another page of the site (a link or the back button): the page itself
+           opens from the middle, so what is on screen is simply there, without a second animation. */
+        try {
+          var nav = w.performance.getEntriesByType('navigation')[0];
+          var type = nav ? nav.type : '';
+          var fromSite = !!d.referrer && new URL(d.referrer).origin === w.location.origin;
+          if (type !== 'reload' && (type === 'back_forward' || fromSite)) h.classList.add('is-internal');
+        } catch (e) {}
+        /* Every load opens from the middle. Between pages the browser does it (see PAGE CHANGE in the css);
+           on a first visit, a refresh, or in a browser without page transitions, the page does it itself. */
+        var open = function () { h.classList.remove('page-in'); void h.offsetWidth; h.classList.add('page-in'); };
+        if ('onpagereveal' in w) w.addEventListener('pagereveal', function (e) { if (!e.viewTransition) open(); });
+        else open();
+        h.addEventListener('animationend', function (e) { if (e.animationName === 'pageopen') h.classList.remove('page-in'); });
       }
-    },
-    {
-      "@type": "Question",
-      "name": "Welke info zet ik best in mijn bericht?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Hoe meer context, hoe beter: wat je bouwt, voor wie het is, hoe je timing eruitziet en ongeveer wanneer je wil starten. Je hoeft nog niet alles uitgedokterd te hebben. Een ruw idee is genoeg om een gesprek te starten."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Neem je ook kleine projecten aan?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Ja. Niet elk project moet een volledig merksysteem zijn. Heb je een gericht logo, een landingspagina, een motion-asset of een social-mediacampagne nodig? Dan sta ik ook open voor kleinere, afgebakende projecten. Beschrijf gewoon wat je nodig hebt en ik zeg je eerlijk of het past."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Kan ik een call boeken zonder het formulier in te vullen?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Zeker. Stuur gerust een rechtstreekse mail naar design.arnaudboone@gmail.com of stuur een bericht via Instagram @unpeel.design. Het formulier is gewoon de makkelijkste manier om me vooraf de juiste context te geven."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Werk je met klanten buiten België?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Ja. Ik werk op afstand met klanten in heel Europa. Alles loopt via videocall en gedeelde digitale tools. Zit je buiten België? Neem gerust contact op, locatie is nooit een drempel."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Wat als ik niet zeker weet wat ik nodig heb?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Dat is helemaal normaal, en eerlijk gezegd een van de meest voorkomende situaties waarmee ik werk. Stuur me een bericht over waar je staat en wat je wil bereiken, ik help je de juiste scope en aanpak te bepalen. Vrijblijvend."
-      }
-    }
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ContactPage",
-  "url": "https://unpeeldesign.com/contact",
-  "name": "Contact · Start een merkproject | Unpeel Design",
-  "description": "Neem contact op met Arnaud Boone, freelance brand designer in Gent. Antwoord binnen 24 uur.",
-  "mainEntity": { "@id": "https://unpeeldesign.com/#business" }
-}
-</script>
-  <script src="https://analytics.ahrefs.com/analytics.js" data-key="lHdxi6uilQ7AK1otl88LCA" async></script>
+      var oy = h.style.overflowY; h.style.overflowY = 'scroll';
+      var W = h.clientWidth; h.style.overflowY = oy;
+      var cols = w.matchMedia('(min-width: 1100px)').matches ? 24 : (w.matchMedia('(min-width: 700px)').matches ? 12 : 8);
+      var m = cols === 8 ? 0.5 : 1;
+      var cell = Math.min(72, Math.floor(W / (cols + 2 * m)));
+      h.style.setProperty('--cell', cell + 'px');
+      h.style.setProperty('--mx', Math.round((W - cols * cell) / 2) + 'px');
+    })(document, window);
+  </script>
 </head>
-<body>
+<body id="top">
 
-<div id="cursor"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 16 12"><path d="M0 6h14.5M9 1l5.5 5-5.5 5"/></symbol>
+  <symbol id="home" viewBox="0 0 20 20"><path d="M3 8.6 10 2.6l7 6V17H3z"/></symbol>
+</svg>
 
-<div class="mob-overlay" id="mobOverlay">
-  <button class="mob-close" id="mobClose" aria-label="Menu sluiten">×</button>
-  <a href="/nl/" class="mob-logo-link" aria-label="Unpeel Design, home">
-    <img src="/uploads/LOGO ICON-02 2.jpg" alt="Unpeel Design" class="mob-logo-img" loading="eager">
-  </a>
-  <ul>
-    <li><a href="/nl/">Home</a></li>
-    <li><a href="/nl/works">Werk</a></li>
-    <li><a href="/nl/about">Over mij</a></li>
-    <li><a href="/nl/contact">Contact</a></li>
-  </ul>
-  <div class="lang-toggle mob-lang">
-    <a href="/contact">EN</a>
-    <span class="active">NL</span>
+
+<!-- ═══ HEADER ═══ -->
+<header class="head" id="head">
+  <div class="head__row">
+    <div class="head__start">
+      <a class="head__back pill" href="/nl/" aria-label="Homepage"><svg class="home" aria-hidden="true"><use href="#home"/></svg></a>
+      <p class="head__avail"><span class="live" aria-hidden="true"></span><span class="head__say">Beschikbaar<span class="head__more"> voor projecten en freelancewerk</span></span></p>
+    </div>
+    <nav class="head__nav" aria-label="Hoofdmenu">
+      <a class="pill" href="/nl/projects">Projecten</a>
+      <a class="pill" href="/nl/#services">Diensten</a>
+      <a class="pill" href="/nl/about">Over mij</a>
+    </nav>
+    <div class="head__end">
+      <details class="lang" data-lang>
+        <summary class="lang__btn pill" aria-label="Taal: Nederlands">NL</summary>
+        <ul class="lang__list">
+          <li><a href="/contact" lang="en" hreflang="en">English <span class="lang__code">EN</span></a></li>
+          <li><a href="/nl/contact" aria-current="true" lang="nl" hreflang="nl">Nederlands <span class="lang__code">NL</span></a></li>
+        </ul>
+      </details>
+      <a class="reserve" href="/nl/contact">
+        <span class="reserve__dot" aria-hidden="true"><svg class="arrow"><use href="#arrow"/></svg></span>
+        <span class="reserve__text"><span class="reserve__title">Reserveer je plek</span> <span class="reserve__sub" data-booking>Nog 1 plek vrij deze maand</span></span>
+      </a>
+      <button class="head__menu pill" type="button" data-menu-open aria-expanded="false" aria-controls="menu">Menu</button>
+    </div>
   </div>
-  <a href="/nl/contact" class="mob-cta">Start een project</a>
+</header>
+
+<!-- ═══ MOBILE MENU ═══ -->
+<div class="menu" id="menu" hidden>
+  <div class="menu__top">
+    <p class="head__avail"><span class="live" aria-hidden="true"></span><span class="head__say">Beschikbaar<span class="head__more"> voor projecten en freelancewerk</span></span></p>
+    <button class="menu__close pill" type="button" data-menu-close>Sluiten</button>
+  </div>
+  <nav class="menu__nav" aria-label="Hoofdmenu">
+    <a href="/nl/">Home</a>
+    <a href="/nl/projects">Projecten</a>
+    <a href="/nl/#services">Diensten</a>
+    <a href="/nl/about">Over mij</a>
+    <a href="/nl/contact" aria-current="page">Contact</a>
+  </nav>
+  <div class="menu__foot">
+    <a class="reserve" href="/nl/contact">
+      <span class="reserve__dot" aria-hidden="true"><svg class="arrow"><use href="#arrow"/></svg></span>
+      <span class="reserve__text"><span class="reserve__title">Reserveer je plek</span> <span class="reserve__sub" data-booking>Nog 1 plek vrij deze maand</span></span>
+    </a>
+    <p class="menu__lang"><a href="/contact" lang="en" hreflang="en">EN</a> <a href="/nl/contact" aria-current="true" lang="nl" hreflang="nl">NL</a></p>
+  </div>
 </div>
 
-<nav>
-  <a href="/nl/" class="nav-logo" aria-label="Unpeel Design, home">
-    <img src="/uploads/LOGO ICON-02 2.jpg" alt="Unpeel Design" loading="eager">
-  </a>
-  <div class="nav-right">
-    <ul class="nav-links">
-      <li><a href="/nl/">Home</a></li>
-      <li><a href="/nl/works">Werk</a></li>
-      <li><a href="/nl/about">Over mij</a></li>
-      <li><a href="/nl/contact">Contact</a></li>
-    </ul>
-    <div class="avail-pill"><span class="avail-dot"></span>Beschikbaar</div>
-    <div class="lang-toggle">
-      <a href="/contact">EN</a>
-      <span class="active">NL</span>
-    </div>
-    <a href="/nl/contact" class="nav-cta">Start een project</a>
-    <button class="hamburger" id="hamburger" aria-label="Menu openen"><span></span><span></span><span></span></button>
-  </div>
-</nav>
+<main id="main">
 
-<main>
-
-<!-- ═══ SECTION 1 — HEADER ═══ -->
-<section class="ct-header">
-  <p class="section-label fade-up">Contact</p>
-  <h1 class="ct-h1 fade-up d1">Laten we iets echts<br>bouwen.</h1>
-  <p class="ct-sub fade-up d2">Op zoek naar branding? <a href="/nl/#packages">Kies een pakket</a> en ik neem het van daar over. Voor al de rest (AI-video, webdesign, packaging of iets op maat) schrijf je me hieronder. Ik antwoord binnen 24 uur.</p>
-  <div class="fade-up d3">
-    <span class="ct-avail-badge"><span class="ct-avail-dot"></span>Momenteel beschikbaar voor nieuwe projecten</span>
-  </div>
-</section>
-
-<!-- ═══ SECTION 2 — MAIN CONTACT ═══ -->
-<section class="ct-main">
-
-  <!-- LEFT — FORM -->
-  <div class="ct-left">
-    <a href="mailto:design.arnaudboone@gmail.com" class="ct-email-link fade-up">design.arnaudboone@gmail.com</a>
-
-    <style>
-      .ct-sub a{color:var(--ink);text-decoration:underline;text-underline-offset:3px;}
-      .ct-pkg-chip{display:inline-flex;align-items:center;gap:10px;align-self:flex-start;padding:8px 8px 8px 16px;border:1px solid var(--ink);border-radius:40px;font-size:14px;}
-      .ct-pkg-chip[hidden]{display:none;}
-      .ct-pkg-chip span{font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--gray);}
-      .ct-pkg-chip strong{font-weight:500;}
-      .ct-pkg-chip button{width:24px;height:24px;border-radius:50%;background:var(--subtle);font-size:15px;line-height:1;display:inline-flex;align-items:center;justify-content:center;}
-    </style>
-    <form class="c-form" id="contactForm" action="https://formspree.io/f/xgobvrgy" method="POST" autocomplete="off">
-      <input type="hidden" name="_subject" id="ct-subject" value="New message (NL), Unpeel Design">
-      <input type="hidden" name="package" id="ct-package" value="">
-      <div class="ct-pkg-chip" id="ct-pkg-chip" hidden>
-        <span>Pakket</span><strong id="ct-pkg-name"></strong>
-        <button type="button" id="ct-pkg-clear" aria-label="Pakket verwijderen">×</button>
+  <!-- ═══ BOOK AN INTRO CALL: one centred column, a few lines about you, a few questions, one button.
+       For people who would rather not fill in a form, the email address sits right under the title. ═══ -->
+  <section class="ct" data-snap>
+    <div class="ct__grid">
+      <h1 class="h2 ct__title" data-type>Plan een gesprek.</h1>
+      <div class="ct__mail">
+        <p>Geen fan van formulieren? Stuur me gewoon een mail of bel me.</p>
+        <div class="ct__pills">
+          <a class="pill" href="mailto:design.arnaudboone@gmail.com">design.arnaudboone@gmail.com</a>
+          <a class="pill" href="tel:+32493547401">+32 493 54 74 01</a>
+        </div>
       </div>
-      <div class="c-field fade-up" style="transition-delay:.10s">
-        <label for="ct-name">Naam</label>
-        <input type="text" id="ct-name" name="name" placeholder="Je naam" required>
+      <form class="ctform" action="https://formspree.io/f/xgobvrgy" method="POST" data-contact>
+        <input type="hidden" name="_subject" value="Nieuwe aanvraag voor een kennismaking (NL), Unpeel Design">
+        <fieldset class="ctform__group">
+          <legend class="ctform__q">Eerst iets over jou.</legend>
+          <input class="ctform__line" type="text" name="name" placeholder="Naam" aria-label="Naam" autocomplete="name" required>
+          <input class="ctform__line" type="email" name="email" placeholder="E-mail" aria-label="E-mail" autocomplete="email" required>
+          <input class="ctform__line" type="text" name="company" placeholder="Naam van je merk of bedrijf" aria-label="Naam van je merk of bedrijf" autocomplete="organization">
+          <input class="ctform__line" type="text" name="website" placeholder="Website (optioneel)" aria-label="Website (optioneel)" autocomplete="url">
+        </fieldset>
+        <fieldset class="ctform__group">
+          <legend class="ctform__q">Wat heb je nodig?</legend>
+          <div class="ctform__chips">
+            <label class="ctform__chip"><input type="checkbox" name="need" value="Brand identity"><span>Brand identity</span></label>
+            <label class="ctform__chip"><input type="checkbox" name="need" value="Web design"><span>Web design</span></label>
+            <label class="ctform__chip"><input type="checkbox" name="need" value="Packaging design"><span>Packaging design</span></label>
+            <label class="ctform__chip"><input type="checkbox" name="need" value="AI video"><span>AI video</span></label>
+            <label class="ctform__chip"><input type="checkbox" name="need" value="Something else"><span>Iets anders</span></label>
+          </div>
+        </fieldset>
+        <label class="ctform__group">
+          <span class="ctform__q">Vertel me in 2 of 3 zinnen over je merk.</span>
+          <textarea class="ctform__box" name="message" rows="3" placeholder="Begin hier te typen." required></textarea>
+        </label>
+        <label class="ctform__group">
+          <span class="ctform__q">Welke merken of websites komen het dichtst bij de look die je wil?</span>
+          <textarea class="ctform__box" name="look" rows="3" placeholder="Plak hier links naar websites, Instagram of Pinterest."></textarea>
+        </label>
+        <label class="ctform__group">
+          <span class="ctform__q">Wanneer wil je dat je merk klaar is?</span>
+          <input class="ctform__box" type="text" name="ready" placeholder="Bijvoorbeeld: voor de opening in maart.">
+        </label>
+        <button class="lineblock ctform__send" type="submit"><span>Plan een gesprek</span><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></button>
+        <p class="ctform__note" role="status" aria-live="polite">Ik antwoord binnen 24 uur.</p>
+      </form>
+      <div class="ctdone" id="ctdone" tabindex="-1" hidden>
+        <p class="ctdone__title">Bedankt, je bericht is binnen.</p>
+        <p class="ctdone__text">Ik kom binnen 24 uur bij je terug om het gesprek in te plannen.</p>
       </div>
-      <div class="c-field fade-up" style="transition-delay:.15s">
-        <label for="ct-email">E-mail</label>
-        <input type="email" id="ct-email" name="email" placeholder="je@email.com" required>
+    </div>
+  </section>
+
+  <!-- ═══ GOOD TO KNOW: a few short questions and answers, one open at a time if you like ═══ -->
+  <section class="ctfaq" data-snap>
+    <div class="ctfaq__grid">
+      <h2 class="h2 ctfaq__title" data-type>Goed om te weten.</h2>
+      <div class="ctfaq__list">
+        <details class="faq">
+          <summary><span class="faq__q">Hoe snel antwoord je?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+          <p class="faq__a">Binnen 24 uur, meestal sneller. Schrijf je in het weekend, dan hoor je ten laatste maandagochtend van mij.</p>
+        </details>
+        <details class="faq">
+          <summary><span class="faq__q">Wat gebeurt er nadat ik het formulier verstuur?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+          <p class="faq__a">Ik lees je antwoorden en kom terug met een paar vragen of een eerste idee van de scope. Voelt het als een goede match, dan plannen we een kort kennismakingsgesprek over je merk, de timing en het budget. Vrijblijvend.</p>
+        </details>
+        <details class="faq">
+          <summary><span class="faq__q">Hoe reserveer ik mijn plek?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+          <p class="faq__a">Na het gesprek krijg je een duidelijk voorstel met de prijs en de planning. Met een voorschot ligt je plek in de planning vast en gaat het werk van start. Geen verrassingen onderweg.</p>
+        </details>
+        <details class="faq">
+          <summary><span class="faq__q">Neem je ook kleine projecten aan?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+          <p class="faq__a">Ja. Niet elk merk heeft een volledige identiteit nodig. Een logo, een landing page of één etiket is ook welkom. Vertel me wat je nodig hebt, dan zeg ik je eerlijk of ik de juiste persoon ben.</p>
+        </details>
+        <details class="faq">
+          <summary><span class="faq__q">Werk je ook buiten België?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+          <p class="faq__a">Ja. De meeste klanten zitten in België, maar ik werk met merken in heel Europa. Gesprekken lopen via videocall en de rest delen we online.</p>
+        </details>
+        <details class="faq">
+          <summary><span class="faq__q">En als ik nog niet goed weet wat ik nodig heb?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+          <p class="faq__a">Dat is heel normaal. Vertel me waar je staat en wat je wil bereiken, dan help ik je de juiste scope te vinden.</p>
+        </details>
       </div>
-      <div class="c-field fade-up" style="transition-delay:.20s">
-        <label for="ct-msg">Je bericht</label>
-        <textarea id="ct-msg" name="message" placeholder="Waarmee kan ik je helpen?" rows="5" required></textarea>
-      </div>
-      <div class="fade-up" style="transition-delay:.25s">
-        <button type="submit" class="c-submit">Verstuur bericht →</button>
-        <p class="c-note" style="margin-top:12px">Ik antwoord binnen 24 uur.</p>
-      </div>
-    </form>
-    <script>
-    (function () {
-      var names = { startup: 'Startup', studio: 'Studio', fullbrand: 'Full Brand' };
-      var name = names[new URLSearchParams(location.search).get('package')];
-      if (!name) return;
-      var chip = document.getElementById('ct-pkg-chip');
-      var input = document.getElementById('ct-package');
-      var subject = document.getElementById('ct-subject');
-      var msg = document.getElementById('ct-msg');
-      document.getElementById('ct-pkg-name').textContent = name;
-      input.value = name;
-      subject.value = 'New ' + name + ' package request (NL), Unpeel Design';
-      msg.placeholder = 'Vertel me kort over je merk en wanneer je wil starten.';
-      chip.hidden = false;
-      document.getElementById('ct-pkg-clear').addEventListener('click', function () {
-        input.value = '';
-        subject.value = 'New message (NL), Unpeel Design';
-        msg.placeholder = 'Waarmee kan ik je helpen?';
-        chip.hidden = true;
-        history.replaceState(null, '', location.pathname);
-      });
-    })();
-    </script>
-
-    <div class="c-success" id="formSuccess" style="display:none;flex-direction:column;gap:12px;padding:48px 0;">
-      <p style="font-family:var(--serif);font-size:clamp(22px,3vw,36px);line-height:1.3;">Bericht verstuurd.<br>Ik kom binnen 24 uur bij je terug.</p>
     </div>
-  </div>
-
-  <!-- RIGHT — PORTRAIT + DETAILS -->
-  <div class="ct-right">
-    <div class="ct-portrait-wrap">
-      <img class="ct-portrait" src="/uploads/works/Ewd3Lvi96rp4d2DuWdqZr1v6gg.webp" alt="Arnaud Boone, brand designer bij Unpeel Design" loading="eager">
-    </div>
-
-    <p class="section-label ct-details-label">Direct contact</p>
-    <div class="ct-detail-row">
-      <span class="ct-detail-label">E-mail</span>
-      <a href="mailto:design.arnaudboone@gmail.com" class="ct-detail-val">design.arnaudboone@gmail.com</a>
-    </div>
-    <div class="ct-detail-row">
-      <span class="ct-detail-label">Telefoon</span>
-      <a href="tel:+32493547401" class="ct-detail-val">+32 493 54 74 01</a>
-    </div>
-    <div class="ct-detail-row">
-      <span class="ct-detail-label">Locatie</span>
-      <span class="ct-detail-val">Gent, België</span>
-    </div>
-    <div class="ct-detail-row">
-      <span class="ct-detail-label">Instagram</span>
-      <a href="https://www.instagram.com/unpeel.design" target="_blank" rel="noopener" class="ct-detail-val">@unpeel.design</a>
-    </div>
-    <div class="ct-detail-row">
-      <span class="ct-detail-label">LinkedIn</span>
-      <a href="https://www.linkedin.com/in/arnaud-boone-95a8162b6" target="_blank" rel="noopener" class="ct-detail-val">Arnaud Boone</a>
-    </div>
-    <p class="ct-avail-note">Beschikbaar for projects in Belgium and across Europe. Remote-friendly.</p>
-  </div>
-
-</section>
-
-<!-- ═══ SECTION 3 — WHAT HAPPENS NEXT ═══ -->
-<section class="ct-next">
-  <div class="ct-next-head">
-    <p class="section-label fade-up">Wat Er Daarna Gebeurt</p>
-    <h2 class="section-title fade-up d1">Geen giswerk. Gewoon een duidelijke volgende stap.</h2>
-  </div>
-  <div class="ct-steps">
-    <div class="ct-step fade-up">
-      <span class="ct-step-num">01</span>
-      <p class="ct-step-title">Jij stuurt een bericht</p>
-      <p class="ct-step-text">Vul het formulier hierboven in met zoveel mogelijk detail. Hoe meer context je geeft, hoe beter ik kan antwoorden.</p>
-    </div>
-    <div class="ct-step fade-up d1">
-      <span class="ct-step-num">02</span>
-      <p class="ct-step-title">Ik kom terug binnen 24 uur</p>
-      <p class="ct-step-text">Ik lees je briefing zorgvuldig en kom terug met een eerlijke kijk, of dat nu een voorstel van scope, een vraag of een aanbeveling is.</p>
-    </div>
-    <div class="ct-step fade-up d2">
-      <span class="ct-step-num">03</span>
-      <p class="ct-step-title">We plannen een call</p>
-      <p class="ct-step-text">Voelt het als een goede match, dan plannen we een korte kennismakingscall om scope, timing en budget af te stemmen. Geen verplichting, geen druk.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ═══ SECTION 4 — FAQ ═══ -->
-<section class="ct-faq">
-  <div class="faq-head">
-    <p class="section-label fade-up">FAQ</p>
-    <h2 class="section-title fade-up d1">Voor je contact opneemt.</h2>
-  </div>
-  <div class="faq-list">
-
-    <div class="faq-item open">
-      <div class="faq-q" role="button" tabindex="0" aria-expanded="true"><h3>Hoe snel antwoord je?</h3><span class="faq-icon" aria-hidden="true">+</span></div>
-      <div class="faq-ans"><p>Ik antwoord op elk bericht binnen 24 uur, meestal sneller. Stuur je een bericht in het weekend, dan hoor je ten laatste maandagochtend van mij.</p></div>
-    </div>
-
-    <div class="faq-item">
-      <div class="faq-q" role="button" tabindex="0" aria-expanded="false"><h3>Welke info zet ik best in mijn bericht?</h3><span class="faq-icon" aria-hidden="true">+</span></div>
-      <div class="faq-ans"><p>Hoe meer context, hoe beter: wat je bouwt, voor wie het is, hoe je timing eruitziet en ongeveer wanneer je wil starten. Je hoeft nog niet alles uitgedokterd te hebben. Een ruw idee is genoeg om een gesprek te starten.</p></div>
-    </div>
-
-    <div class="faq-item">
-      <div class="faq-q" role="button" tabindex="0" aria-expanded="false"><h3>Neem je ook kleine projecten aan?</h3><span class="faq-icon" aria-hidden="true">+</span></div>
-      <div class="faq-ans"><p>Ja. Niet elk project moet een volledig merksysteem zijn. Heb je een gericht logo, een landingspagina, een motion-asset of een social-mediacampagne nodig? Dan sta ik ook open voor kleinere, afgebakende projecten. Beschrijf gewoon wat je nodig hebt en ik zeg je eerlijk of het past.</p></div>
-    </div>
-
-    <div class="faq-item">
-      <div class="faq-q" role="button" tabindex="0" aria-expanded="false"><h3>Kan ik een call boeken zonder het formulier in te vullen?</h3><span class="faq-icon" aria-hidden="true">+</span></div>
-      <div class="faq-ans"><p>Zeker. Stuur gerust een rechtstreekse mail naar design.arnaudboone@gmail.com of stuur een bericht via Instagram @unpeel.design. Het formulier is gewoon de makkelijkste manier om me vooraf de juiste context te geven.</p></div>
-    </div>
-
-    <div class="faq-item">
-      <div class="faq-q" role="button" tabindex="0" aria-expanded="false"><h3>Werk je met klanten buiten België?</h3><span class="faq-icon" aria-hidden="true">+</span></div>
-      <div class="faq-ans"><p>Ja. Ik werk op afstand met klanten in heel Europa. Alles loopt via videocall en gedeelde digitale tools. Zit je buiten België? Neem gerust contact op, locatie is nooit een drempel.</p></div>
-    </div>
-
-    <div class="faq-item">
-      <div class="faq-q" role="button" tabindex="0" aria-expanded="false"><h3>Wat als ik niet zeker weet wat ik nodig heb?</h3><span class="faq-icon" aria-hidden="true">+</span></div>
-      <div class="faq-ans"><p>Dat is helemaal normaal, en eerlijk gezegd een van de meest voorkomende situaties waarmee ik werk. Stuur me een bericht over waar je staat en wat je wil bereiken, ik help je de juiste scope en aanpak te bepalen. Vrijblijvend.</p></div>
-    </div>
-
-  </div>
-</section>
-
-<!-- ═══ SECTION 5 — SOCIALS STRIP ═══ -->
-<div class="ct-socials">
-  <a href="mailto:design.arnaudboone@gmail.com" class="ct-social">
-    <span class="ct-social-label">E-mail</span>
-    <span class="ct-social-val">design.arnaudboone@gmail.com</span>
-  </a>
-  <a href="https://www.instagram.com/unpeel.design" target="_blank" rel="noopener" class="ct-social">
-    <span class="ct-social-label">Instagram</span>
-    <span class="ct-social-val">@unpeel.design</span>
-  </a>
-  <a href="https://www.linkedin.com/in/arnaud-boone-95a8162b6" target="_blank" rel="noopener" class="ct-social">
-    <span class="ct-social-label">LinkedIn</span>
-    <span class="ct-social-val">Arnaud Boone</span>
-  </a>
-</div>
+  </section>
 
 </main>
 
 <!-- ═══ FOOTER ═══ -->
-<footer data-layout="a">
-  <div class="f-news">
-    <p class="f-news-text">Blijf geïnspireerd. Nooit spam.</p>
-    <form class="f-news-form" id="newsForm">
-      <input type="email" placeholder="your@email.com" aria-label="E-mail voor nieuwsbrief">
-      <button type="submit">Inschrijven →</button>
-    </form>
-  </div>
-  <div class="f-main f-main-4">
-    <div>
-      <img src="/uploads/LOGO ICON-02 2.jpg" alt="Unpeel Design" class="f-logo" loading="eager">
-      <p class="f-tag">Freelance brand designer uit Gent, België</p>
-    </div>
-    <div>
-      <p class="f-col-title">Menu</p>
-      <ul class="f-links">
-        <li><a href="/nl/">Home</a></li>
-        <li><a href="/nl/works">Werk</a></li>
-        <li><a href="/nl/about">Over mij</a></li>
-        <li><a href="/nl/contact">Contact</a></li>
-      </ul>
-    </div>
-    <div>
-      <p class="f-col-title">Lokaal in Gent</p>
-      <ul class="f-links">
-        <li><a href="/nl/huisstijl-ontwerper-gent">Huisstijl Gent</a></li>
-        <li><a href="/nl/logo-ontwerp-gent">Logo ontwerp Gent</a></li>
-        <li><a href="/nl/branding-horeca-gent">Branding horeca</a></li>
-      </ul>
-    </div>
-    <div>
-      <p class="f-col-title">Bereik mij</p>
-      <ul class="f-links">
-        <li><a href="mailto:design.arnaudboone@gmail.com">E-mail</a></li>
-        <li><a href="tel:+32493547401">+32 493 54 74 01</a></li>
-        <li><a href="https://www.instagram.com/unpeel.design" target="_blank" rel="noopener">Instagram</a></li>
-        <li><a href="https://www.linkedin.com/in/arnaud-boone-95a8162b6" target="_blank" rel="noopener">LinkedIn</a></li>
-        <li><a href="https://share.google/ScGtFEcQbVnz1keGX" target="_blank" rel="noopener">Google Maps</a></li>
-      </ul>
-    </div>
-  </div>
-  <div class="f-bottom">
-    <span>©2026 Unpeel Design · Arnaud Boone</span>
-    <span>BE1036122524</span>
-    <a href="/nl/privacy">Privacybeleid</a>
+<footer class="foot">
+  <div class="foot__grid">
+    <a class="foot__cta" lang="en" href="/nl/contact">Let’s unpeel your brand.</a>
+    <p class="foot__kicker">Heb je iets in gedachten?</p>
+    <nav class="foot__nav" aria-label="Footer">
+      <a class="cellink" href="/nl/projects">Projecten</a>
+      <a class="cellink" href="/nl/#services">Diensten</a>
+      <a class="cellink" href="/nl/about">Over mij</a>
+      <a class="cellink" href="/nl/contact" aria-current="page">Contact</a>
+    </nav>
+    <p class="foot__line"><span class="live" aria-hidden="true"></span><span class="head__say">Beschikbaar<span class="head__more"> voor projecten en freelancewerk</span></span></p>
+    <a class="foot__book" href="/nl/contact"><span>Start een project</span><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+    <a class="foot__mark" href="#top" aria-label="Unpeel, terug naar boven">
+      <svg class="mark" viewBox="37.57 68.62 79.44 22.75" aria-hidden="true" data-assemble="foot">
+        <path d="M46.28,86.05c-4.81,0-8.71-3.91-8.71-8.71v-7.98h4.45v7.98c0,2.35,1.91,4.27,4.27,4.27s4.27-1.91,4.27-4.27v-7.98h4.45v7.98c0,4.81-3.91,8.71-8.71,8.71Z"/>
+        <path d="M72.59,85.34h-4.45v-7.98c0-2.35-1.91-4.27-4.27-4.27s-4.27,1.91-4.27,4.27v7.98h-4.45v-7.98c0-4.81,3.91-8.71,8.71-8.71s8.71,3.91,8.71,8.71v7.98Z"/>
+        <path d="M81.47,68.62c-4.81,0-8.71,3.91-8.71,8.71v14.04h4.45v-6.44c1.26.71,2.72,1.12,4.27,1.12,4.81,0,8.71-3.91,8.71-8.71s-3.91-8.71-8.71-8.71ZM81.47,81.61c-2.35,0-4.27-1.91-4.27-4.27s1.91-4.27,4.27-4.27,4.27,1.91,4.27,4.27-1.91,4.27-4.27,4.27Z"/>
+        <path d="M99.15,75.45h-3.86c.7-1.41,2.15-2.38,3.82-2.38v-4.45c-4.81,0-8.71,3.91-8.71,8.71s3.91,8.71,8.71,8.71v-4.45c-1.67,0-3.12-.97-3.82-2.38h3.86v-3.78Z"/>
+        <path d="M108.13,75.45h-3.86c.7-1.41,2.15-2.38,3.82-2.38v-4.45c-4.81,0-8.71,3.91-8.71,8.71s3.91,8.71,8.71,8.71v-4.45c-1.67,0-3.12-.97-3.82-2.38h3.86v-3.78Z"/>
+        <path d="M117.01,86.05c-4.81,0-8.71-3.91-8.71-8.71v-8.7h4.45v8.7c0,2.35,1.91,4.27,4.27,4.27v4.45Z"/>
+      </svg>
+    </a>
+    <p class="foot__legal">
+      <span>© 2026 Unpeel Design</span>
+      <span>Arnaud Boone, Gent, België</span>
+      <a href="tel:+32493547401">+32 493 54 74 01</a>
+      <span>Btw BE1036122524</span>
+      <a href="/nl/privacy">Privacy</a>
+    </p>
+    <p class="foot__social">
+      <a href="https://www.instagram.com/unpeel.design" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.linkedin.com/in/arnaud-boone-95a8162b6" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://share.google/ScGtFEcQbVnz1keGX" target="_blank" rel="noopener">Google Maps</a>
+    </p>
   </div>
 </footer>
 
-<script src="/script-v2.js"></script>
-
-
-<!-- ═══ COOKIE BANNER ═══ -->
-<div id="cookieBanner" style="display:none;position:fixed;bottom:0;left:0;right:0;background:#111111;color:#fff;padding:20px 80px;z-index:9998;align-items:center;justify-content:space-between;gap:24px;transform:translateY(100%);transition:transform 400ms ease;">
-  <p style="font-size:13px;line-height:1.6;margin:0;flex:1;">We gebruiken cookies om je ervaring te verbeteren en het siteverkeer te bekijken. <a href="/nl/privacy" style="color:#fff;text-underline-offset:3px;">Meer weten</a></p>
-  <div style="display:flex;gap:8px;flex-shrink:0;">
-    <button id="cookieAccept" style="background:#fff;color:#111;border:none;padding:10px 24px;font-size:12px;letter-spacing:.06em;cursor:pointer;font-family:inherit;transition:background .2s;">Alles accepteren</button>
-    <button id="cookieWeigeren" style="background:transparent;color:#fff;border:1px solid rgba(255,255,255,.3);padding:10px 24px;font-size:12px;letter-spacing:.06em;cursor:pointer;font-family:inherit;transition:border-color .2s;">Weigeren</button>
+<!-- ═══ COOKIES: a small note at the bottom left. Google Analytics only loads after "Accept". ═══ -->
+<div class="cookie" data-cookie hidden role="region" aria-label="Cookies">
+  <p class="cookie__text">Deze site gebruikt cookies om bezoeken te meten. <a href="/nl/privacy">Privacy</a></p>
+  <div class="cookie__btns">
+    <button class="pill cookie__yes" type="button" data-cookie-yes>Accepteren</button>
+    <button class="pill" type="button" data-cookie-no>Nee, bedankt</button>
   </div>
 </div>
-<style>
-  @media(max-width:768px){
-    #cookieBanner{padding:20px 24px!important;flex-direction:column!important;align-items:flex-start!important;}
-    #cookieBanner>div{display:flex;width:100%;gap:8px;}
-    #cookieBanner button{flex:1;}
-  }
-  #cookieAccept:hover{background:#E8E8E8!important;}
-  #cookieWeigeren:hover{border-color:#fff!important;}
-</style>
-<script>
-(function(){
-  var banner  = document.getElementById('cookieBanner');
-  var accept  = document.getElementById('cookieAccept');
-  var decline = document.getElementById('cookieWeigeren');
 
-  function loadGoogleAnalytics() {
-    var s = document.createElement('script');
-    s.async = true;
-    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-295D1F09W3';
-    document.head.appendChild(s);
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-295D1F09W3');
-  }
-
-  function hideBanner() {
-    banner.style.transform  = 'translateY(100%)';
-    banner.style.transition = 'transform 400ms ease';
-    setTimeout(function(){ banner.style.display = 'none'; }, 400);
-  }
-
-  function showBanner() {
-    banner.style.display = 'flex';
-    requestAnimationFrame(function(){
-      requestAnimationFrame(function(){ banner.style.transform = 'translateY(0)'; });
-    });
-  }
-
-  /* On every page load — check stored consent */
-  var consent = localStorage.getItem('unpeel_cookie_consent');
-  if (consent === 'accepted') {
-    loadGoogleAnalytics();
-  } else if (!consent) {
-    setTimeout(function(){ showBanner(); }, 1000);
-  }
-
-  accept.addEventListener('click', function(){
-    localStorage.setItem('unpeel_cookie_consent', 'accepted');
-    loadGoogleAnalytics();
-    hideBanner();
-  });
-
-  decline.addEventListener('click', function(){
-    localStorage.setItem('unpeel_cookie_consent', 'declined');
-    hideBanner();
-  });
-})();
-</script>
-
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.26/dist/lenis.min.js"></script>
+<script src="/site.js"></script>
 </body>
 </html>

@@ -1,39 +1,83 @@
-# Canonical clean URLs: send any *.html request to its extensionless twin
+# Unpeel Design · redirects (written by publish.py)
+
+# One hop from www and http to the real address
+http://www.unpeeldesign.com/*  https://unpeeldesign.com/:splat  301!
+https://www.unpeeldesign.com/*  https://unpeeldesign.com/:splat  301!
+
+# Old addresses of the previous site -> their place on the new site
+/works  /projects  301!
+/works.html  /projects  301!
+/nl/works  /nl/projects  301!
+/nl/works.html  /nl/projects  301!
+/services  /services/brand-identity  301!
+/services.html  /services/brand-identity  301!
+/nl/services  /nl/services/brand-identity  301!
+/nl/services.html  /nl/services/brand-identity  301!
+/approach  /about  301!
+/approach.html  /about  301!
+/nl/approach  /nl/about  301!
+/nl/approach.html  /nl/about  301!
+/packages  /services/brand-identity  301!
+/packages.html  /services/brand-identity  301!
+/nl/packages  /nl/services/brand-identity  301!
+/nl/packages.html  /nl/services/brand-identity  301!
+/index-v1  /  301!
+/index-v1.html  /  301!
+
+# Projects hidden for now (302: they may come back)
+/works/bocoeur  /projects  302!
+/works/bocoeur.html  /projects  302!
+/nl/works/bocoeur  /nl/projects  302!
+/nl/works/bocoeur.html  /nl/projects  302!
+/works/hella-fast  /projects  302!
+/works/hella-fast.html  /projects  302!
+/nl/works/hella-fast  /nl/projects  302!
+/nl/works/hella-fast.html  /nl/projects  302!
+
+# Clean addresses: any *.html request goes to its address without .html
 /about.html  /about  301!
-/approach.html  /approach  301!
 /contact.html  /contact  301!
 /index.html  /  301!
 /nl/about.html  /nl/about  301!
-/nl/approach.html  /nl/approach  301!
+/nl/branding-horeca-gent.html  /nl/branding-horeca-gent  301!
 /nl/contact.html  /nl/contact  301!
+/nl/huisstijl-ontwerper-gent.html  /nl/huisstijl-ontwerper-gent  301!
 /nl/index.html  /nl/  301!
-/nl/packages.html  /nl/packages  301!
+/nl/logo-ontwerp-gent.html  /nl/logo-ontwerp-gent  301!
 /nl/privacy.html  /nl/privacy  301!
-/nl/services.html  /nl/services  301!
-/nl/works.html  /nl/works  301!
+/nl/projects.html  /nl/projects  301!
+/nl/services/ai-video.html  /nl/services/ai-video  301!
+/nl/services/brand-identity.html  /nl/services/brand-identity  301!
+/nl/services/packaging-design.html  /nl/services/packaging-design  301!
+/nl/services/web-design.html  /nl/services/web-design  301!
 /nl/works/aaronblommaert.html  /nl/works/aaronblommaert  301!
-/nl/works/hella-fast.html  /nl/works/hella-fast  301!
+/nl/works/food-and-fit.html  /nl/works/food-and-fit  301!
+/nl/works/maatkasten-online.html  /nl/works/maatkasten-online  301!
 /nl/works/melabody.html  /nl/works/melabody  301!
+/nl/works/pand-invest.html  /nl/works/pand-invest  301!
 /nl/works/shared-ground.html  /nl/works/shared-ground  301!
 /nl/works/smashed.html  /nl/works/smashed  301!
 /nl/works/stellar-secrets.html  /nl/works/stellar-secrets  301!
 /nl/works/tuillerien.html  /nl/works/tuillerien  301!
 /nl/works/tuinen-arnaud.html  /nl/works/tuinen-arnaud  301!
 /nl/works/walter-swennen.html  /nl/works/walter-swennen  301!
-/packages.html  /packages  301!
 /privacy.html  /privacy  301!
-/services.html  /services  301!
-/works.html  /works  301!
+/projects.html  /projects  301!
+/services/ai-video.html  /services/ai-video  301!
+/services/brand-identity.html  /services/brand-identity  301!
+/services/packaging-design.html  /services/packaging-design  301!
+/services/web-design.html  /services/web-design  301!
 /works/aaronblommaert.html  /works/aaronblommaert  301!
-/works/hella-fast.html  /works/hella-fast  301!
+/works/food-and-fit.html  /works/food-and-fit  301!
+/works/maatkasten-online.html  /works/maatkasten-online  301!
 /works/melabody.html  /works/melabody  301!
+/works/pand-invest.html  /works/pand-invest  301!
 /works/shared-ground.html  /works/shared-ground  301!
 /works/smashed.html  /works/smashed  301!
 /works/stellar-secrets.html  /works/stellar-secrets  301!
 /works/tuillerien.html  /works/tuillerien  301!
 /works/tuinen-arnaud.html  /works/tuinen-arnaud  301!
 /works/walter-swennen.html  /works/walter-swennen  301!
-/index-v1.html  /  301!
-/nl/huisstijl-ontwerper-gent.html  /nl/huisstijl-ontwerper-gent  301!
-/nl/logo-ontwerp-gent.html  /nl/logo-ontwerp-gent  301!
-/nl/branding-horeca-gent.html  /nl/branding-horeca-gent  301!
+
+# Dutch pages that don't exist get the Dutch 404 page
+/nl/*  /nl/404.html  404

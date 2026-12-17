@@ -2,673 +2,311 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="theme-color" content="#ffffff">
-  <meta name="google-site-verification" content="BHa-VvpV51PnZd5FdLUdtTX2AKKadKOePdvKZ110OOc">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Arnaud Boone · Freelance Brand Designer in Ghent | Unpeel</title>
-  <meta name="description" content="Meet Arnaud Boone, a freelance brand designer in Ghent and founder of Unpeel Design. Strategic branding for startups, restaurants and founders across Belgium.">
-  <meta property="og:title" content="Arnaud Boone · Freelance Brand Designer in Ghent | Unpeel">
-  <meta property="og:description" content="Meet Arnaud Boone, a freelance brand designer in Ghent and founder of Unpeel Design. Strategic branding for startups, restaurants and founders across Belgium.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://unpeeldesign.com/about">
-  <meta property="og:image" content="https://unpeeldesign.com/uploads/works/GAA3SWx40lK4K0KJKUyyydZEGRM.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Arnaud Boone · Freelance Brand Designer in Ghent | Unpeel">
-  <meta name="twitter:description" content="Meet Arnaud Boone, a freelance brand designer in Ghent and founder of Unpeel Design. Strategic branding for startups, restaurants and founders across Belgium.">
-  <meta name="twitter:image" content="https://unpeeldesign.com/uploads/works/GAA3SWx40lK4K0KJKUyyydZEGRM.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arnaud Boone, brand designer in Ghent · Unpeel Design</title>
+  <meta name="description" content="Arnaud Boone is a freelance brand designer in Ghent. Brand identity, web design and packaging design, from the first sketch to launch.">
+  <meta name="theme-color" content="#f8f8f6">
+  <link rel="icon" href="/img/favicon/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="/img/favicon/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/img/favicon/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,700&display=swap" rel="stylesheet">
-  <link rel="icon" href="/uploads/LOGO%20ICON-02%202.jpg">
-  <link rel="stylesheet" href="/styles-v2.css">
-  <style>
-    /* ═══ PAGE PADDING ═══ */
-    .ab-header, .ab-story, .ab-values, .ab-background,
-    .ab-diff, .ab-faq, .ab-cta { padding-left: 80px; padding-right: 80px; }
-
-    /* ═══ SECTION 1 — HEADER ═══ */
-    @keyframes abFadeIn { from { opacity: 0; } to { opacity: 1; } }
-    .ab-header {
-      padding-top: 120px; padding-bottom: 80px;
-      border-bottom: 1px solid var(--border);
-      display: flex; justify-content: space-between;
-      align-items: flex-start; gap: 64px;
-    }
-    .ab-header-text { flex: 1; min-width: 0; }
-    .ab-h1 {
-      font-family: var(--serif);
-      font-size: clamp(48px, 6vw, 88px);
-      line-height: .96; letter-spacing: -.01em;
-      margin: 16px 0 24px;
-    }
-    .ab-sub { font-size: 15px; color: var(--gray); line-height: 1.75; max-width: 480px; }
-    .ab-header-photo { flex: 0 0 42%; max-width: 420px; }
-    .ab-portrait {
-      width: 100%; aspect-ratio: 3/4;
-      object-fit: cover; object-position: center top;
-      display: block;
-      opacity: 0; animation: abFadeIn .7s ease .35s forwards;
-    }
-
-    /* ═══ SECTION 2 — STORY ═══ */
-    .ab-story {
-      padding-top: 100px; padding-bottom: 100px;
-      display: grid; grid-template-columns: 40fr 60fr;
-      gap: 80px; align-items: start;
-      border-bottom: 1px solid var(--border);
-    }
-    .ab-pull {
-      font-family: var(--serif); font-style: normal; font-weight: 500;
-      font-size: clamp(20px, 2.2vw, 30px); line-height: 1.45;
-      color: var(--ink); position: sticky; top: 96px;
-    }
-    .ab-chapter { margin-bottom: 36px; }
-    .ab-chapter:last-child { margin-bottom: 0; }
-    .ab-chapter-title {
-      font-size: 10px; letter-spacing: .15em; text-transform: uppercase;
-      color: var(--gray); margin-bottom: 12px; display: block;
-    }
-    .ab-chapter-text { font-size: 15px; color: var(--gray); line-height: 1.82; }
-
-    /* ═══ SECTION 3 — VALUES ═══ */
-    .ab-values {
-      padding-top: 100px; padding-bottom: 100px;
-      border-bottom: 1px solid var(--border);
-    }
-    .ab-values-head { margin-bottom: 48px; }
-    .values-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
-    .value-card { border: 1px solid var(--border); padding: 32px; }
-    .value-title { font-size: 15px; font-weight: 500; color: var(--ink); margin-bottom: 14px; display: block; }
-    .value-text { font-size: 14px; color: var(--gray); line-height: 1.75; }
-
-    /* ═══ SECTION 4 — BACKGROUND ═══ */
-    .ab-background {
-      padding-top: 100px; padding-bottom: 100px;
-      border-bottom: 1px solid var(--border);
-    }
-    .ab-bg-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; }
-    .ab-bg-label { margin-bottom: 36px; }
-    .tl-item {
-      display: grid; grid-template-columns: 88px 1fr;
-      gap: 0 20px; padding: 20px 0;
-      border-bottom: 1px solid var(--border); align-items: start;
-    }
-    .tl-item:first-child { border-top: 1px solid var(--border); }
-    .tl-period {
-      font-size: 11px; color: var(--gray);
-      letter-spacing: .04em; padding-top: 2px;
-    }
-    .tl-role { font-size: 14px; font-weight: 500; color: var(--ink); margin-bottom: 3px; display: block; }
-    .tl-org { font-size: 13px; color: var(--gray); }
-    .int-text { font-size: 15px; color: var(--gray); line-height: 1.82; margin-bottom: 28px; }
-    .int-tags { display: flex; gap: 8px; flex-wrap: wrap; }
-    .int-tag {
-      font-size: 10px; letter-spacing: .08em; text-transform: uppercase;
-      border: 1px solid var(--border); padding: 6px 14px; color: var(--ink);
-    }
-
-    /* ═══ SECTION 5 — UNPEEL DIFFERENCE ═══ */
-    .ab-diff {
-      padding-top: 100px; padding-bottom: 100px;
-      background: var(--subtle);
-    }
-    .ab-diff-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
-    .ab-diff-left { position: sticky; top: 96px; }
-    .ab-diff-heading {
-      font-family: var(--serif);
-      font-size: clamp(24px, 2.8vw, 40px);
-      line-height: 1.1; letter-spacing: -.015em; margin-top: 16px;
-    }
-    .diff-stmt { border-bottom: 1px solid var(--border); padding: 28px 0; }
-    .diff-stmt:first-child { border-top: 1px solid var(--border); }
-    .diff-stmt-title { font-size: 15px; font-weight: 500; color: var(--ink); margin-bottom: 10px; }
-    .diff-stmt-text { font-size: 14px; color: var(--gray); line-height: 1.75; }
-
-    /* ═══ SECTION 6 — FAQ ═══ */
-    .ab-faq { padding-top: 100px; padding-bottom: 100px; }
-    .ab-faq .faq-head { margin-bottom: 56px; }
-    .ab-faq .faq-list { max-width: 760px; }
-
-    /* ═══ SECTION 7 — DARK CTA ═══ */
-    .ab-cta {
-      background: #111111; color: #fff;
-      padding-top: 120px; padding-bottom: 120px;
-      text-align: center;
-    }
-    .ab-cta-h {
-      font-family: var(--serif);
-      font-size: clamp(34px, 4.5vw, 64px);
-      line-height: 1.04; margin-bottom: 22px;
-    }
-    .ab-cta-sub {
-      font-size: 15px; color: rgba(255,255,255,.55);
-      line-height: 1.75; max-width: 480px;
-      margin: 0 auto 44px;
-    }
-    .btn-white {
-      display: inline-flex; align-items: center; gap: 8px;
-      padding: 15px 36px; background: #fff; color: #111;
-      border: 1px solid #fff; font-size: 13px; letter-spacing: .04em;
-      transition: background .2s, color .2s;
-    }
-    .btn-white:hover { background: transparent; color: #fff; }
-
-    /* ═══ FADE-LEFT ═══ */
-    .fade-left {
-      opacity: 0; transform: translateX(-18px);
-      transition: opacity .55s ease, transform .55s ease;
-    }
-    .fade-left.visible { opacity: 1; transform: none; }
-
-    /* ═══ RESPONSIVE ═══ */
-    @media (max-width: 1024px) {
-      .ab-header, .ab-story, .ab-values, .ab-background,
-      .ab-diff, .ab-faq, .ab-cta { padding-left: 48px; padding-right: 48px; }
-      .ab-header { gap: 40px; }
-      .values-grid { grid-template-columns: repeat(2, 1fr); }
-    }
-    @media (max-width: 768px) {
-      .ab-header, .ab-story, .ab-values, .ab-background,
-      .ab-diff, .ab-faq, .ab-cta { padding-left: 24px; padding-right: 24px; }
-      .ab-header { padding-top: 80px; padding-bottom: 48px; flex-direction: column; }
-      .ab-header-photo { max-width: 100%; flex: none; order: 2; }
-      .ab-portrait {
-        height: 400px !important;
-        width: 100% !important;
-        max-height: none !important;
-        aspect-ratio: unset !important;
-        object-fit: cover !important;
-        object-position: center 20% !important;
-        border-radius: 12px !important;
-      }
-      .ab-story { grid-template-columns: 1fr; gap: 40px; padding-top: 64px; padding-bottom: 64px; }
-      .ab-pull { position: static; }
-      .ab-values { padding-top: 64px; padding-bottom: 64px; }
-      .values-grid { grid-template-columns: 1fr; }
-      .ab-background { padding-top: 64px; padding-bottom: 64px; }
-      .ab-bg-grid { grid-template-columns: 1fr; gap: 48px; }
-      .ab-diff { padding-top: 64px; padding-bottom: 64px; }
-      .ab-diff-grid { grid-template-columns: 1fr; gap: 40px; }
-      .ab-diff-left { position: static; }
-      .ab-faq { padding-top: 64px; padding-bottom: 64px; }
-      .ab-cta { padding-top: 80px; padding-bottom: 80px; }
-    }
-    @media (max-width: 768px) {
-      img[src*="Ewd3Lvi96rp4d2DuWdqZr1v6gg"] {
-        width: 75% !important;
-        height: auto !important;
-        aspect-ratio: 3/4 !important;
-        object-fit: cover !important;
-        object-position: center 15% !important;
-        border-radius: 12px !important;
-        margin-left: 0 !important;
-        margin-right: auto !important;
-        display: block !important;
-      }
-    }
-  </style>
-  <link rel="canonical" href="https://unpeeldesign.com/about">
+  <link rel="preconnect" href="https://api.fontshare.com">
+  <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap" rel="stylesheet">
   <link rel="alternate" hreflang="en" href="https://unpeeldesign.com/about">
   <link rel="alternate" hreflang="nl-BE" href="https://unpeeldesign.com/nl/about">
   <link rel="alternate" hreflang="x-default" href="https://unpeeldesign.com/about">
+  <link rel="canonical" href="https://unpeeldesign.com/about">
+  <meta name="robots" content="max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Unpeel Design">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:locale:alternate" content="nl_BE">
+  <meta property="og:title" content="Arnaud Boone, brand designer in Ghent · Unpeel Design">
+  <meta property="og:description" content="Arnaud Boone is a freelance brand designer in Ghent. Brand identity, web design and packaging design, from the first sketch to launch.">
+  <meta property="og:url" content="https://unpeeldesign.com/about">
+  <meta property="og:image" content="https://unpeeldesign.com/uploads/works/Ewd3Lvi96rp4d2DuWdqZr1v6gg.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Arnaud Boone, brand designer in Ghent · Unpeel Design">
+  <meta name="twitter:description" content="Arnaud Boone is a freelance brand designer in Ghent. Brand identity, web design and packaging design, from the first sketch to launch.">
+  <meta name="twitter:image" content="https://unpeeldesign.com/uploads/works/Ewd3Lvi96rp4d2DuWdqZr1v6gg.webp">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "@id": "https://unpeeldesign.com/about#arnaud-boone",
-    "name": "Arnaud Boone",
-    "jobTitle": "Freelance Brand Designer",
-    "description": "Arnaud Boone is a freelance brand designer based in Ghent, Belgium, and the founder of Unpeel Design. He creates brand identities, logos, brand strategy, motion design and web design for startups, restaurants, hotels, artists and creative founders across Belgium and Europe.",
-    "url": "https://unpeeldesign.com/about",
-    "image": "https://unpeeldesign.com/uploads/works/GAA3SWx40lK4K0KJKUyyydZEGRM.png",
-    "email": "design.arnaudboone@gmail.com",
-    "telephone": "+32493547401",
-    "nationality": {"@type": "Country", "name": "Belgium"},
-    "homeLocation": {
-      "@type": "Place",
-      "name": "Ghent, Belgium"
-    },
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Ghent",
-      "addressRegion": "East Flanders",
-      "addressCountry": "BE"
-    },
-    "worksFor": { "@id": "https://unpeeldesign.com/#business" },
-    "knowsAbout": [
-      "Brand identity design",
-      "Logo design",
-      "Brand strategy",
-      "Visual identity systems",
-      "Motion design",
-      "Packaging design",
-      "Web design",
-      "Rebranding"
-    ],
-    "knowsLanguage": ["nl", "en"],
-    "alumniOf": [
-      {"@type": "CollegeOrUniversity", "name": "LUCA School of Arts"},
-      {"@type": "CollegeOrUniversity", "name": "Arteveldehogeschool"}
-    ],
-    "sameAs": [
-      "https://www.instagram.com/unpeel.design",
-      "https://www.linkedin.com/in/arnaud-boone-95a8162b6"
-    ]
-  }
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://unpeeldesign.com/about#arnaud-boone",
+  "name": "Arnaud Boone",
+  "jobTitle": "Freelance designer",
+  "url": "https://unpeeldesign.com/about",
+  "worksFor": {
+    "@id": "https://unpeeldesign.com/#business"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Ghent",
+    "addressCountry": "BE"
+  },
+  "sameAs": [
+    "https://www.instagram.com/unpeel.design",
+    "https://www.linkedin.com/in/arnaud-boone-95a8162b6"
+  ]
+}
   </script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Who are you?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "I'm a 26-year-old freelance brand designer based in Ghent, Belgium, and the founder of Unpeel Design, a strategic branding studio working with startups, restaurants, hotels and creative founders. I studied Visual Design at LUCA School of Arts and completed a postgraduate in branding at Arteveldehogeschool. I've been working independently since 2025."
+  <link rel="stylesheet" href="/site.css">
+  <!-- Page change: wait until the page content is in before the new page opens -->
+  <link rel="expect" href="#main" blocking="render">
+  <script>
+    /* Measure the cell grid before first paint so nothing jumps. */
+    (function (d, w) {
+      var h = d.documentElement;
+      h.classList.add('js');
+      var reduce = w.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (!reduce) {
+        h.classList.add('js-motion');
+        w.setTimeout(function () { if (!w.gsap || !w.ScrollTrigger) h.classList.remove('js-motion'); }, 3500);
+        /* Coming from another page of the site (a link or the back button): the page itself
+           opens from the middle, so what is on screen is simply there, without a second animation. */
+        try {
+          var nav = w.performance.getEntriesByType('navigation')[0];
+          var type = nav ? nav.type : '';
+          var fromSite = !!d.referrer && new URL(d.referrer).origin === w.location.origin;
+          if (type !== 'reload' && (type === 'back_forward' || fromSite)) h.classList.add('is-internal');
+        } catch (e) {}
+        /* Every load opens from the middle. Between pages the browser does it (see PAGE CHANGE in the css);
+           on a first visit, a refresh, or in a browser without page transitions, the page does it itself. */
+        var open = function () { h.classList.remove('page-in'); void h.offsetWidth; h.classList.add('page-in'); };
+        if ('onpagereveal' in w) w.addEventListener('pagereveal', function (e) { if (!e.viewTransition) open(); });
+        else open();
+        h.addEventListener('animationend', function (e) { if (e.animationName === 'pageopen') h.classList.remove('page-in'); });
       }
-    },
-    {
-      "@type": "Question",
-      "name": "What is Unpeel Design?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Unpeel Design is my independent design studio. The name reflects the core philosophy: before designing anything, you need to unpeel the layers of a brand to find its true core, its purpose, personality and story. Every project starts from that foundation."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Where are you based and do you work internationally?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "I'm based in Ghent, Belgium. While most of my clients are Belgian, from Ghent, Antwerp, Brussels and beyond, I work remotely with clients across Europe. Location has never been a barrier to great collaboration."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What kind of clients do you work with?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Startups, restaurants, hotels, artists and creative founders, both new brands and rebrands. The common thread is founders who are genuinely passionate about their brand and understand that strong design is not a cost, it is an investment. If you are ambitious and serious about growing your business, we are probably a good fit."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do I start a project with Unpeel?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Simply get in touch via the contact form or by email. Describe your project, your timeline and your goals. I'll come back to you within 24 hours with honest thoughts on how I can help and what the right scope looks like."
-      }
-    }
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "https://unpeeldesign.com/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "About",
-      "item": "https://unpeeldesign.com/about"
-    }
-  ]
-}
-</script>
-  <script src="https://analytics.ahrefs.com/analytics.js" data-key="lHdxi6uilQ7AK1otl88LCA" async></script>
+      var oy = h.style.overflowY; h.style.overflowY = 'scroll';
+      var W = h.clientWidth; h.style.overflowY = oy;
+      var cols = w.matchMedia('(min-width: 1100px)').matches ? 24 : (w.matchMedia('(min-width: 700px)').matches ? 12 : 8);
+      var m = cols === 8 ? 0.5 : 1;
+      var cell = Math.min(72, Math.floor(W / (cols + 2 * m)));
+      h.style.setProperty('--cell', cell + 'px');
+      h.style.setProperty('--mx', Math.round((W - cols * cell) / 2) + 'px');
+    })(document, window);
+  </script>
 </head>
-<body>
+<body id="top">
 
-<div id="cursor"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 16 12"><path d="M0 6h14.5M9 1l5.5 5-5.5 5"/></symbol>
+  <symbol id="home" viewBox="0 0 20 20"><path d="M3 8.6 10 2.6l7 6V17H3z"/></symbol>
+</svg>
 
-<div class="mob-overlay" id="mobOverlay">
-  <button class="mob-close" id="mobClose" aria-label="Close menu">×</button>
-  <a href="/" class="mob-logo-link" aria-label="Unpeel Design, Home">
-    <img src="/uploads/LOGO ICON-02 2.jpg" alt="Unpeel Design" class="mob-logo-img" loading="eager">
-  </a>
-  <ul>
-    <li><a href="/">Home</a></li>
-    <li><a href="/works">Works</a></li>
-    <li><a href="/about">About</a></li>
-    <li><a href="/contact">Contact</a></li>
-  </ul>
-  <div class="lang-toggle mob-lang">
-    <span class="active">EN</span>
-    <a href="/nl/about">NL</a>
+
+<!-- ═══ HEADER ═══ -->
+<header class="head" id="head">
+  <div class="head__row">
+    <div class="head__start">
+      <a class="head__back pill" href="/" aria-label="Homepage"><svg class="home" aria-hidden="true"><use href="#home"/></svg></a>
+      <p class="head__avail"><span class="live" aria-hidden="true"></span><span class="head__say">Available<span class="head__more"> for projects and freelance work</span></span></p>
+    </div>
+    <nav class="head__nav" aria-label="Main">
+      <a class="pill" href="/projects">Projects</a>
+      <a class="pill" href="/#services">Services</a>
+      <a class="pill" href="/about" aria-current="page">About</a>
+    </nav>
+    <div class="head__end">
+      <details class="lang" data-lang>
+        <summary class="lang__btn pill" aria-label="Language: English">EN</summary>
+        <ul class="lang__list">
+          <li><a href="/about" aria-current="true" lang="en" hreflang="en">English <span class="lang__code">EN</span></a></li>
+          <li><a href="/nl/about" lang="nl" hreflang="nl">Nederlands <span class="lang__code">NL</span></a></li>
+        </ul>
+      </details>
+      <a class="reserve" href="/contact">
+        <span class="reserve__dot" aria-hidden="true"><svg class="arrow"><use href="#arrow"/></svg></span>
+        <span class="reserve__text"><span class="reserve__title">Reserve your spot</span> <span class="reserve__sub" data-booking>Only 1 spot left this month</span></span>
+      </a>
+      <button class="head__menu pill" type="button" data-menu-open aria-expanded="false" aria-controls="menu">Menu</button>
+    </div>
   </div>
-  <a href="/contact" class="mob-cta">Start a project</a>
+</header>
+
+<!-- ═══ MOBILE MENU ═══ -->
+<div class="menu" id="menu" hidden>
+  <div class="menu__top">
+    <p class="head__avail"><span class="live" aria-hidden="true"></span><span class="head__say">Available<span class="head__more"> for projects and freelance work</span></span></p>
+    <button class="menu__close pill" type="button" data-menu-close>Close</button>
+  </div>
+  <nav class="menu__nav" aria-label="Main">
+    <a href="/">Home</a>
+    <a href="/projects">Projects</a>
+    <a href="/#services">Services</a>
+    <a href="/about" aria-current="page">About</a>
+    <a href="/contact">Contact</a>
+  </nav>
+  <div class="menu__foot">
+    <a class="reserve" href="/contact">
+      <span class="reserve__dot" aria-hidden="true"><svg class="arrow"><use href="#arrow"/></svg></span>
+      <span class="reserve__text"><span class="reserve__title">Reserve your spot</span> <span class="reserve__sub" data-booking>Only 1 spot left this month</span></span>
+    </a>
+    <p class="menu__lang"><a href="/about" aria-current="true" lang="en" hreflang="en">EN</a> <a href="/nl/about" lang="nl" hreflang="nl">NL</a></p>
+  </div>
 </div>
 
-<nav>
-  <a href="/" class="nav-logo" aria-label="Unpeel Design, Home">
-    <img src="/uploads/LOGO ICON-02 2.jpg" alt="Unpeel Design" loading="eager">
-  </a>
-  <div class="nav-right">
-    <ul class="nav-links">
-      <li><a href="/">Home</a></li>
-      <li><a href="/works">Works</a></li>
-      <li><a href="/about">About</a></li>
-      <li><a href="/contact">Contact</a></li>
-    </ul>
-    <div class="avail-pill"><span class="avail-dot"></span>Available</div>
-    <div class="lang-toggle">
-      <span class="active">EN</span>
-      <a href="/nl/about">NL</a>
-    </div>
-    <a href="/contact" class="nav-cta">Start a project</a>
-    <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
-  </div>
-</nav>
+<main id="main">
 
-<main>
-
-<!-- ═══ SECTION 1 — HEADER ═══ -->
-<section class="ab-header">
-  <div class="ab-header-text">
-    <p class="section-label fade-up">About</p>
-    <h1 class="ab-h1 fade-up d1">Design starts<br>at the core.</h1>
-    <p class="ab-sub fade-up d2">I'm Arnaud Boone, a 26-year-old brand designer from Ghent. I founded Unpeel because I believe every brand has a story worth telling. You just have to know how to unpeel it.</p>
-  </div>
-  <div class="ab-header-photo">
-    <img class="ab-portrait" src="/uploads/works/Ewd3Lvi96rp4d2DuWdqZr1v6gg.webp" alt="Arnaud Boone, Unpeel Design" loading="eager">
-  </div>
-</section>
-
-<!-- ═══ SECTION 2 — STORY ═══ -->
-<section class="ab-story">
-  <div class="ab-story-left">
-    <p class="ab-pull fade-left">"There is so much bad design in the world. And most of it could be fixed so easily."</p>
-  </div>
-  <div class="ab-story-right">
-    <div class="ab-chapter fade-up">
-      <span class="ab-chapter-title">Growing up</span>
-      <p class="ab-chapter-text">Drawing was never a hobby for me. It was just how I processed the world. Growing up in Ghent with my sister, I spent hours sketching without knowing it would one day become my profession. When graphic design appeared as a subject in secondary school, something clicked. Not just the making of things, but the thinking behind them.</p>
-    </div>
-    <div class="ab-chapter fade-up d1">
-      <span class="ab-chapter-title">Finding the craft</span>
-      <p class="ab-chapter-text">That passion led me to LUCA School of Arts in Ghent, where I studied Visual Design. Not content to stop there, I went on to complete a postgraduate in branding at Arteveldehogeschool, because I understood early that a logo without strategy is just decoration. Branding, I realised, is everything. Not just what something looks like, but how it behaves, what it says, and what it makes people feel.</p>
-    </div>
-    <div class="ab-chapter fade-up d2">
-      <span class="ab-chapter-title">Starting Unpeel</span>
-      <p class="ab-chapter-text">The name says it all. Unpeel is about going back to the core of a brand. Stripping away assumptions, trends and noise to find what a company actually is. Its purpose. Its personality. Its reason to exist. Only from that foundation can you build something honest and lasting. That is the process behind every project I take on.</p>
-    </div>
-    <div class="ab-chapter fade-up d3">
-      <span class="ab-chapter-title">The frustration that drives me</span>
-      <p class="ab-chapter-text">What keeps me motivated is also what frustrates me most. There is an enormous amount of bad design in the world, and most of it could be fixed with a little more strategic thinking. Too many designers treat branding as a visual exercise. Too many clients think a logo is enough. I've made it my mission to prove otherwise, one brand at a time.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ═══ SECTION 3 — VALUES ═══ -->
-<section class="ab-values">
-  <div class="ab-values-head">
-    <p class="section-label fade-up">Values</p>
-    <h2 class="section-title fade-up d1">What I stand for.</h2>
-  </div>
-  <div class="values-grid">
-    <div class="value-card fade-up">
-      <span class="value-title">Strategy before aesthetics</span>
-      <p class="value-text">A brand should never be built around a designer's style. Every visual decision should be rooted in strategy: what the brand needs to communicate, not what looks good in a portfolio.</p>
-    </div>
-    <div class="value-card fade-up d1">
-      <span class="value-title">Honesty above all</span>
-      <p class="value-text">If something isn't right, I'll say so. I'd rather have an uncomfortable conversation early than deliver something that doesn't work. My clients always get my honest opinion.</p>
-    </div>
-    <div class="value-card fade-up d2">
-      <span class="value-title">Design is everything</span>
-      <p class="value-text">Branding is not just a logo. It is the complete experience of a brand: the way it speaks, moves, looks and feels. Every touchpoint is an opportunity to build trust or lose it.</p>
-    </div>
-    <div class="value-card fade-up d3">
-      <span class="value-title">Built to last</span>
-      <p class="value-text">Trends fade. Strong identities don't. I design for longevity, not for what's fashionable right now, but for what will still feel right in ten years.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ═══ SECTION 4 — BACKGROUND ═══ -->
-<section class="ab-background">
-  <div class="ab-bg-grid">
-    <div class="ab-bg-left">
-      <div class="ab-bg-label">
-        <p class="section-label fade-up">Background</p>
-      </div>
-      <div class="tl-item fade-left">
-        <span class="tl-period">2022-2025</span>
-        <div><span class="tl-role">Visual Design</span><span class="tl-org">LUCA School of Arts, Ghent</span></div>
-      </div>
-      <div class="tl-item fade-left" style="transition-delay:.06s">
-        <span class="tl-period">2025</span>
-        <div><span class="tl-role">Postgraduate Branding</span><span class="tl-org">Arteveldehogeschool, Ghent</span></div>
-      </div>
-      <div class="tl-item fade-left" style="transition-delay:.12s">
-        <span class="tl-period">2024</span>
-        <div><span class="tl-role">Junior Designer</span><span class="tl-org">Graphius</span></div>
-      </div>
-      <div class="tl-item fade-left" style="transition-delay:.18s">
-        <span class="tl-period">2025</span>
-        <div><span class="tl-role">Brand Designer</span><span class="tl-org">Bureau Blanc</span></div>
-      </div>
-      <div class="tl-item fade-left" style="transition-delay:.24s">
-        <span class="tl-period">2025-2026</span>
-        <div><span class="tl-role">Graphic Designer</span><span class="tl-org">Maatkasten Online, Drongen</span></div>
-      </div>
-      <div class="tl-item fade-left" style="transition-delay:.30s">
-        <span class="tl-period">2025-now</span>
-        <div><span class="tl-role">Founder &amp; Independent Brand Designer</span><span class="tl-org">Unpeel Design</span></div>
+  <!-- ═══ PAGE TITLE: what Unpeel is about ═══ -->
+  <section class="abhead" data-snap>
+    <div class="abhead__grid">
+      <p class="abhead__label" data-type>About</p>
+      <h1 class="h2 abhead__title" data-type>Design starts <br><span class="tone">at the core.</span></h1>
+      <div class="abhead__cols">
+        <p data-type>Unpeel is about getting back to the core of a brand. Before I design anything, I strip away the trends and the noise to find what your company really is: its story, its purpose and its personality.</p>
+        <p data-type>From there, I build one clear identity that runs through everything, from the logo to the website and the packaging. Honest, easy to recognise and made to last.</p>
       </div>
     </div>
-    <div class="ab-bg-right fade-up d1">
-      <p class="section-label" style="margin-bottom:36px">Beyond Design</p>
-      <p class="int-text">When I'm not designing, I'm probably on a tennis or padel court. Sport is where I reset. I travel as much as I can, always looking at how different cultures express themselves visually. And I have a deep appreciation for clothing design. The way a well-designed T-shirt can communicate an entire attitude in a single glance still amazes me.</p>
-      <div class="int-tags">
-        <span class="int-tag">Tennis &amp; Padel</span>
-        <span class="int-tag">Travel</span>
-        <span class="int-tag">Clothing Design</span>
-      </div>
+  </section>
+
+  <!-- ═══ ME: a short introduction and my photo ═══ -->
+  <section class="abme" data-snap>
+    <div class="abme__grid">
+      <h2 class="h2 abme__title" data-type>One studio. <br><span class="tone">Just me.</span></h2>
+      <p class="abme__text" data-type>I’m Arnaud Boone, a brand designer from Ghent with a background in visual design and branding. You work with me directly, from the first sketch to launch.</p>
+      <div class="cellimg abme__photo"><img src="/uploads/works/Ewd3Lvi96rp4d2DuWdqZr1v6gg.webp" alt="Arnaud Boone, founder of Unpeel Design" width="1100" height="1467" loading="lazy"></div>
     </div>
+  </section>
+
+  <!-- ═══ WHAT I DO: the three crafts ═══ -->
+  <section class="abcraft" data-snap>
+    <div class="abcraft__grid">
+      <h2 class="h2" data-type>Four crafts. <br><span class="tone">One voice.</span></h2>
+      <ul class="abcraft__list">
+        <li class="abcraft__item">
+          <h3 class="abcraft__name" data-type>Brand identity</h3>
+          <p class="abcraft__text" data-type>Logo, colours, type and tone of voice, built as one system so your brand always looks like itself.</p>
+          <ul class="abcraft__tags">
+            <li>Brand strategy</li>
+            <li>Logo design</li>
+            <li>Brand guidelines</li>
+          </ul>
+        </li>
+        <li class="abcraft__item">
+          <h3 class="abcraft__name" data-type>Web design</h3>
+          <p class="abcraft__text" data-type>Websites that look and feel like your brand, and are clear to use on every screen.</p>
+          <ul class="abcraft__tags">
+            <li>Website design</li>
+            <li>App design</li>
+            <li>Responsive design</li>
+          </ul>
+        </li>
+        <li class="abcraft__item">
+          <h3 class="abcraft__name" data-type>Packaging design</h3>
+          <p class="abcraft__text" data-type>Packaging that stands out on the shelf and tells your story at a glance.</p>
+          <ul class="abcraft__tags">
+            <li>Product packaging</li>
+            <li>Labels</li>
+            <li>Books and print</li>
+          </ul>
+        </li>
+        <li class="abcraft__item">
+          <h3 class="abcraft__name" data-type>AI video</h3>
+          <p class="abcraft__text" data-type>Ads, videos and photos made with AI, then finished by hand so they look like your brand.</p>
+          <ul class="abcraft__tags">
+            <li>Video ads</li>
+            <li>AI photos</li>
+            <li>Social media content</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ═══ HOW I WORK: four steps, one cell lower each time ═══ -->
+  <section class="abwork" data-snap>
+    <div class="abwork__grid">
+      <h2 class="h2" data-type>How I work.</h2>
+      <ol class="abwork__steps">
+        <li class="abwork__step">
+          <span class="abwork__num" data-type>01</span>
+          <h3 class="abwork__name" data-type>Unpeel</h3>
+          <p class="abwork__text" data-type>A workshop about your story, your goals and your audience.</p>
+        </li>
+        <li class="abwork__step">
+          <span class="abwork__num" data-type>02</span>
+          <h3 class="abwork__name" data-type>Define</h3>
+          <p class="abwork__text" data-type>I turn what we found into a clear strategy and direction.</p>
+        </li>
+        <li class="abwork__step">
+          <span class="abwork__num" data-type>03</span>
+          <h3 class="abwork__name" data-type>Design</h3>
+          <p class="abwork__text" data-type>Two creative routes. We choose one together and refine it.</p>
+        </li>
+        <li class="abwork__step">
+          <span class="abwork__num" data-type>04</span>
+          <h3 class="abwork__name" data-type>Deliver</h3>
+          <p class="abwork__text" data-type>Every file and guideline you need, and support as you grow.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ═══ RESERVE YOUR SPOT: centred, just above the footer ═══ -->
+  <div class="pagecta">
+    <a class="reserve reserve--lg" href="/contact">
+      <span class="reserve__dot" aria-hidden="true"><svg class="arrow"><use href="#arrow"/></svg></span>
+      <span class="reserve__text"><span class="reserve__title">Reserve your spot</span> <span class="reserve__sub" data-booking>Only 1 spot left this month</span></span>
+    </a>
   </div>
-</section>
-
-<!-- ═══ SECTION 5 — UNPEEL DIFFERENCE ═══ -->
-<section class="ab-diff">
-  <div class="ab-diff-grid">
-    <div class="ab-diff-left">
-      <p class="section-label fade-up">Why Unpeel</p>
-      <h2 class="ab-diff-heading fade-up d1">Most designers build around their own style. I build around your brand.</h2>
-    </div>
-    <div class="ab-diff-right">
-      <div class="diff-stmt fade-up">
-        <p class="diff-stmt-title">One designer, full ownership.</p>
-        <p class="diff-stmt-text">You work directly with me, not an account manager, not a junior. Every decision, every detail, handled personally from start to finish.</p>
-      </div>
-      <div class="diff-stmt fade-up d1">
-        <p class="diff-stmt-title">Strategy is not optional.</p>
-        <p class="diff-stmt-text">Every project starts with a strategy workshop. Design without understanding is just guesswork. I never skip the thinking.</p>
-      </div>
-      <div class="diff-stmt fade-up d2">
-        <p class="diff-stmt-title">Passionate clients only.</p>
-        <p class="diff-stmt-text">I work best with founders and business owners who understand that branding is not a luxury, it is infrastructure. If you are serious about growing your brand, we will work well together.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══ SECTION 6 — FAQ ═══ -->
-<section class="ab-faq">
-  <div class="faq-head">
-    <p class="section-label fade-up">FAQ</p>
-    <h2 class="section-title fade-up d1">Getting to know Unpeel.</h2>
-  </div>
-  <div class="faq-list">
-
-    <div class="faq-item open">
-      <div class="faq-q" role="button" tabindex="0" aria-expanded="true"><h3>Who are you?</h3><span class="faq-icon" aria-hidden="true">+</span></div>
-      <div class="faq-ans"><p>I'm a 26-year-old freelance brand designer based in Ghent, Belgium, and the founder of Unpeel Design, a strategic branding studio working with startups, restaurants, hotels and creative founders. I studied Visual Design at LUCA School of Arts and completed a postgraduate in branding at Arteveldehogeschool. I've been working independently since 2025.</p></div>
-    </div>
-
-    <div class="faq-item">
-      <div class="faq-q" role="button" tabindex="0" aria-expanded="false"><h3>What is Unpeel Design?</h3><span class="faq-icon" aria-hidden="true">+</span></div>
-      <div class="faq-ans"><p>Unpeel Design is my independent design studio. The name reflects the core philosophy: before designing anything, you need to unpeel the layers of a brand to find its true core, its purpose, personality and story. Every project starts from that foundation.</p></div>
-    </div>
-
-    <div class="faq-item">
-      <div class="faq-q" role="button" tabindex="0" aria-expanded="false"><h3>Where are you based and do you work internationally?</h3><span class="faq-icon" aria-hidden="true">+</span></div>
-      <div class="faq-ans"><p>I'm based in Ghent, Belgium. While most of my clients are Belgian, from Ghent, Antwerp, Brussels and beyond, I work remotely with clients across Europe. Location has never been a barrier to great collaboration.</p></div>
-    </div>
-
-    <div class="faq-item">
-      <div class="faq-q" role="button" tabindex="0" aria-expanded="false"><h3>What kind of clients do you work with?</h3><span class="faq-icon" aria-hidden="true">+</span></div>
-      <div class="faq-ans"><p>Startups, restaurants, hotels, artists and creative founders, both new brands and rebrands. The common thread is founders who are genuinely passionate about their brand and understand that strong design is not a cost, it is an investment. If you are ambitious and serious about growing your business, we are probably a good fit.</p></div>
-    </div>
-
-    <div class="faq-item">
-      <div class="faq-q" role="button" tabindex="0" aria-expanded="false"><h3>How do I start a project with Unpeel?</h3><span class="faq-icon" aria-hidden="true">+</span></div>
-      <div class="faq-ans"><p>Simply get in touch via the contact form or by email. Describe your project, your timeline and your goals. I'll come back to you within 24 hours with honest thoughts on how I can help and what the right scope looks like.</p></div>
-    </div>
-
-  </div>
-</section>
-
-<!-- ═══ SECTION 7 — DARK CTA ═══ -->
-<section class="ab-cta">
-  <h2 class="ab-cta-h fade-up">Let's build something real.</h2>
-  <p class="ab-cta-sub fade-up d1">Tell me about your brand. I'll tell you honestly how I can help.</p>
-  <a href="/contact" class="btn-white fade-up d2">Get in touch →</a>
-</section>
 
 </main>
 
 <!-- ═══ FOOTER ═══ -->
-<footer data-layout="a">
-  <div class="f-news">
-    <p class="f-news-text">Stay inspired. No spam, ever.</p>
-    <form class="f-news-form" id="newsForm">
-      <input type="email" placeholder="your@email.com" aria-label="Email for newsletter">
-      <button type="submit">Subscribe →</button>
-    </form>
-  </div>
-  <div class="f-main">
-    <div>
-      <img src="/uploads/LOGO ICON-02 2.jpg" alt="Unpeel Design" class="f-logo" loading="eager">
-      <p class="f-tag">Freelance brand designer based in Ghent (Gent), Belgium</p>
-    </div>
-    <div>
-      <p class="f-col-title">Navigate</p>
-      <ul class="f-links">
-        <li><a href="/">Home</a></li>
-        <li><a href="/works">Works</a></li>
-        <li><a href="/about">About</a></li>
-        <li><a href="/contact">Contact</a></li>
-      </ul>
-    </div>
-    <div>
-      <p class="f-col-title">Connect</p>
-      <ul class="f-links">
-        <li><a href="mailto:design.arnaudboone@gmail.com">Email</a></li>
-        <li><a href="tel:+32493547401">+32 493 54 74 01</a></li>
-        <li><a href="https://www.instagram.com/unpeel.design" target="_blank" rel="noopener">Instagram</a></li>
-        <li><a href="https://www.linkedin.com/in/arnaud-boone-95a8162b6" target="_blank" rel="noopener">LinkedIn</a></li>
-        <li><a href="https://share.google/ScGtFEcQbVnz1keGX" target="_blank" rel="noopener">Google Maps</a></li>
-      </ul>
-    </div>
-  </div>
-  <div class="f-bottom">
-    <span>©2026 Unpeel Design · Arnaud Boone</span>
-    <span>BE1036122524</span>
-    <a href="/privacy">Privacy Policy</a>
+<footer class="foot">
+  <div class="foot__grid">
+    <a class="foot__cta" href="/contact">Let’s unpeel your brand.</a>
+    <p class="foot__kicker">Have something in mind?</p>
+    <nav class="foot__nav" aria-label="Footer">
+      <a class="cellink" href="/projects">Projects</a>
+      <a class="cellink" href="/#services">Services</a>
+      <a class="cellink" href="/about" aria-current="page">About</a>
+      <a class="cellink" href="/contact">Contact</a>
+    </nav>
+    <p class="foot__line"><span class="live" aria-hidden="true"></span><span class="head__say">Available<span class="head__more"> for projects and freelance work</span></span></p>
+    <a class="foot__book" href="/contact"><span>Start a project</span><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+    <a class="foot__mark" href="#top" aria-label="Unpeel, back to top">
+      <svg class="mark" viewBox="37.57 68.62 79.44 22.75" aria-hidden="true" data-assemble="foot">
+        <path d="M46.28,86.05c-4.81,0-8.71-3.91-8.71-8.71v-7.98h4.45v7.98c0,2.35,1.91,4.27,4.27,4.27s4.27-1.91,4.27-4.27v-7.98h4.45v7.98c0,4.81-3.91,8.71-8.71,8.71Z"/>
+        <path d="M72.59,85.34h-4.45v-7.98c0-2.35-1.91-4.27-4.27-4.27s-4.27,1.91-4.27,4.27v7.98h-4.45v-7.98c0-4.81,3.91-8.71,8.71-8.71s8.71,3.91,8.71,8.71v7.98Z"/>
+        <path d="M81.47,68.62c-4.81,0-8.71,3.91-8.71,8.71v14.04h4.45v-6.44c1.26.71,2.72,1.12,4.27,1.12,4.81,0,8.71-3.91,8.71-8.71s-3.91-8.71-8.71-8.71ZM81.47,81.61c-2.35,0-4.27-1.91-4.27-4.27s1.91-4.27,4.27-4.27,4.27,1.91,4.27,4.27-1.91,4.27-4.27,4.27Z"/>
+        <path d="M99.15,75.45h-3.86c.7-1.41,2.15-2.38,3.82-2.38v-4.45c-4.81,0-8.71,3.91-8.71,8.71s3.91,8.71,8.71,8.71v-4.45c-1.67,0-3.12-.97-3.82-2.38h3.86v-3.78Z"/>
+        <path d="M108.13,75.45h-3.86c.7-1.41,2.15-2.38,3.82-2.38v-4.45c-4.81,0-8.71,3.91-8.71,8.71s3.91,8.71,8.71,8.71v-4.45c-1.67,0-3.12-.97-3.82-2.38h3.86v-3.78Z"/>
+        <path d="M117.01,86.05c-4.81,0-8.71-3.91-8.71-8.71v-8.7h4.45v8.7c0,2.35,1.91,4.27,4.27,4.27v4.45Z"/>
+      </svg>
+    </a>
+    <p class="foot__legal">
+      <span>© 2026 Unpeel Design</span>
+      <span>Arnaud Boone, Ghent, Belgium</span>
+      <a href="tel:+32493547401">+32 493 54 74 01</a>
+      <span>VAT BE1036122524</span>
+      <a href="/privacy">Privacy</a>
+    </p>
+    <p class="foot__social">
+      <a href="https://www.instagram.com/unpeel.design" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.linkedin.com/in/arnaud-boone-95a8162b6" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://share.google/ScGtFEcQbVnz1keGX" target="_blank" rel="noopener">Google Maps</a>
+    </p>
   </div>
 </footer>
 
-<script src="/script-v2.js"></script>
-<script>
-(function () {
-  /* ── Fade-left observer ── */
-  var leftObs = new IntersectionObserver(function (entries) {
-    entries.forEach(function (e) {
-      if (e.isIntersecting) { e.target.classList.add('visible'); leftObs.unobserve(e.target); }
-    });
-  }, { threshold: 0.08 });
-  document.querySelectorAll('.fade-left').forEach(function (el) { leftObs.observe(el); });
-})();
-</script>
-
-
-<!-- ═══ COOKIE BANNER ═══ -->
-<div id="cookieBanner" style="display:none;position:fixed;bottom:0;left:0;right:0;background:#111111;color:#fff;padding:20px 80px;z-index:9998;align-items:center;justify-content:space-between;gap:24px;transform:translateY(100%);transition:transform 400ms ease;">
-  <p style="font-size:13px;line-height:1.6;margin:0;flex:1;">We use cookies to improve your experience and analyse site traffic. <a href="/privacy" style="color:#fff;text-underline-offset:3px;">Learn more</a></p>
-  <div style="display:flex;gap:8px;flex-shrink:0;">
-    <button id="cookieAccept" style="background:#fff;color:#111;border:none;padding:10px 24px;font-size:12px;letter-spacing:.06em;cursor:pointer;font-family:inherit;transition:background .2s;">Accept all</button>
-    <button id="cookieDecline" style="background:transparent;color:#fff;border:1px solid rgba(255,255,255,.3);padding:10px 24px;font-size:12px;letter-spacing:.06em;cursor:pointer;font-family:inherit;transition:border-color .2s;">Decline</button>
+<!-- ═══ COOKIES: a small note at the bottom left. Google Analytics only loads after "Accept". ═══ -->
+<div class="cookie" data-cookie hidden role="region" aria-label="Cookies">
+  <p class="cookie__text">This site uses cookies to measure visits. <a href="/privacy">Privacy</a></p>
+  <div class="cookie__btns">
+    <button class="pill cookie__yes" type="button" data-cookie-yes>Accept</button>
+    <button class="pill" type="button" data-cookie-no>No thanks</button>
   </div>
 </div>
-<style>
-  @media(max-width:768px){
-    #cookieBanner{padding:20px 24px!important;flex-direction:column!important;align-items:flex-start!important;}
-    #cookieBanner>div{display:flex;width:100%;gap:8px;}
-    #cookieBanner button{flex:1;}
-  }
-  #cookieAccept:hover{background:#E8E8E8!important;}
-  #cookieDecline:hover{border-color:#fff!important;}
-</style>
-<script>
-(function(){
-  var banner  = document.getElementById('cookieBanner');
-  var accept  = document.getElementById('cookieAccept');
-  var decline = document.getElementById('cookieDecline');
 
-  function loadGoogleAnalytics() {
-    var s = document.createElement('script');
-    s.async = true;
-    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-295D1F09W3';
-    document.head.appendChild(s);
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-295D1F09W3');
-  }
-
-  function hideBanner() {
-    banner.style.transform  = 'translateY(100%)';
-    banner.style.transition = 'transform 400ms ease';
-    setTimeout(function(){ banner.style.display = 'none'; }, 400);
-  }
-
-  function showBanner() {
-    banner.style.display = 'flex';
-    requestAnimationFrame(function(){
-      requestAnimationFrame(function(){ banner.style.transform = 'translateY(0)'; });
-    });
-  }
-
-  /* On every page load — check stored consent */
-  var consent = localStorage.getItem('unpeel_cookie_consent');
-  if (consent === 'accepted') {
-    loadGoogleAnalytics();
-  } else if (!consent) {
-    setTimeout(function(){ showBanner(); }, 1000);
-  }
-
-  accept.addEventListener('click', function(){
-    localStorage.setItem('unpeel_cookie_consent', 'accepted');
-    loadGoogleAnalytics();
-    hideBanner();
-  });
-
-  decline.addEventListener('click', function(){
-    localStorage.setItem('unpeel_cookie_consent', 'declined');
-    hideBanner();
-  });
-})();
-</script>
-
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.26/dist/lenis.min.js"></script>
+<script src="/site.js"></script>
 </body>
 </html>

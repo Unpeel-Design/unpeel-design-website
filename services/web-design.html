@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Web design in Ghent: brand-led websites · Unpeel</title>
+  <meta name="description" content="Brand-led web design in Ghent by Arnaud Boone. Websites that feel like your brand, work on every screen and help visitors take the next step.">
+  <meta name="theme-color" content="#f8f8f6">
+  <link rel="icon" href="/img/favicon/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="/img/favicon/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/img/favicon/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://api.fontshare.com">
+  <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap" rel="stylesheet">
+  <link rel="alternate" hreflang="en" href="https://unpeeldesign.com/services/web-design">
+  <link rel="alternate" hreflang="nl-BE" href="https://unpeeldesign.com/nl/services/web-design">
+  <link rel="alternate" hreflang="x-default" href="https://unpeeldesign.com/services/web-design">
+  <link rel="canonical" href="https://unpeeldesign.com/services/web-design">
+  <meta name="robots" content="max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Unpeel Design">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:locale:alternate" content="nl_BE">
+  <meta property="og:title" content="Web design in Ghent: brand-led websites · Unpeel">
+  <meta property="og:description" content="Brand-led web design in Ghent by Arnaud Boone. Websites that feel like your brand, work on every screen and help visitors take the next step.">
+  <meta property="og:url" content="https://unpeeldesign.com/services/web-design">
+  <meta property="og:image" content="https://unpeeldesign.com/img/posters/shared-ground-hero.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Web design in Ghent: brand-led websites · Unpeel">
+  <meta name="twitter:description" content="Brand-led web design in Ghent by Arnaud Boone. Websites that feel like your brand, work on every screen and help visitors take the next step.">
+  <meta name="twitter:image" content="https://unpeeldesign.com/img/posters/shared-ground-hero.jpg">
+  <link rel="stylesheet" href="/site.css">
+  <!-- Page change: wait until the page content is in before the new page opens -->
+  <link rel="expect" href="#main" blocking="render">
+  <script>
+    /* Measure the cell grid before first paint so nothing jumps. */
+    (function (d, w) {
+      var h = d.documentElement;
+      h.classList.add('js');
+      var reduce = w.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (!reduce) {
+        h.classList.add('js-motion');
+        w.setTimeout(function () { if (!w.gsap || !w.ScrollTrigger) h.classList.remove('js-motion'); }, 3500);
+        /* Coming from another page of the site (a link or the back button): the page itself
+           opens from the middle, so what is on screen is simply there, without a second animation. */
+        try {
+          var nav = w.performance.getEntriesByType('navigation')[0];
+          var type = nav ? nav.type : '';
+          var fromSite = !!d.referrer && new URL(d.referrer).origin === w.location.origin;
+          if (type !== 'reload' && (type === 'back_forward' || fromSite)) h.classList.add('is-internal');
+        } catch (e) {}
+        /* Every load opens from the middle. Between pages the browser does it (see PAGE CHANGE in the css);
+           on a first visit, a refresh, or in a browser without page transitions, the page does it itself. */
+        var open = function () { h.classList.remove('page-in'); void h.offsetWidth; h.classList.add('page-in'); };
+        if ('onpagereveal' in w) w.addEventListener('pagereveal', function (e) { if (!e.viewTransition) open(); });
+        else open();
+        h.addEventListener('animationend', function (e) { if (e.animationName === 'pageopen') h.classList.remove('page-in'); });
+      }
+      var oy = h.style.overflowY; h.style.overflowY = 'scroll';
+      var W = h.clientWidth; h.style.overflowY = oy;
+      var cols = w.matchMedia('(min-width: 1100px)').matches ? 24 : (w.matchMedia('(min-width: 700px)').matches ? 12 : 8);
+      var m = cols === 8 ? 0.5 : 1;
+      var cell = Math.min(72, Math.floor(W / (cols + 2 * m)));
+      h.style.setProperty('--cell', cell + 'px');
+      h.style.setProperty('--mx', Math.round((W - cols * cell) / 2) + 'px');
+    })(document, window);
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": "https://unpeeldesign.com/services/web-design#service",
+      "name": "Web design",
+      "serviceType": "Web design",
+      "description": "Brand-led web design in Ghent by freelance designer Arnaud Boone. Websites that look and feel like your brand, work on every screen and make it easy for visitors to take the next step.",
+      "url": "https://unpeeldesign.com/services/web-design",
+      "provider": {
+        "@id": "https://unpeeldesign.com/#business"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Ghent"
+        },
+        {
+          "@type": "Country",
+          "name": "Belgium"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://unpeeldesign.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Web design",
+          "item": "https://unpeeldesign.com/services/web-design"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do you also build the website?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "I design the website and deliver developer-ready files, so building it is straightforward. If you need someone to build it, I can recommend developers I trust."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need a brand identity before a new website?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not always. If your identity is strong, I design the website around it. If it isn’t, it often makes sense to work on both together, so the website doesn’t have to make up for a weak brand."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will my website work on phones?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Every page is designed for phone, tablet and desktop."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you redesign my existing website?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We look at what works and what doesn’t, then give the site a clearer structure and a look that fits your brand again."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does a website cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every website gets its own quote, based on the number of pages and the amount of custom design. Send me a short description and I’ll reply within 24 hours."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does good web design help with SEO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A clear structure, good headings, fast pages and real content make it easier for search engines to understand what you offer."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body id="top">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 16 12"><path d="M0 6h14.5M9 1l5.5 5-5.5 5"/></symbol>
+  <symbol id="home" viewBox="0 0 20 20"><path d="M3 8.6 10 2.6l7 6V17H3z"/></symbol>
+</svg>
+
+
+<!-- ═══ HEADER ═══ -->
+<header class="head" id="head">
+  <div class="head__row">
+    <div class="head__start">
+      <a class="head__back pill" href="/" aria-label="Homepage"><svg class="home" aria-hidden="true"><use href="#home"/></svg></a>
+      <p class="head__avail"><span class="live" aria-hidden="true"></span><span class="head__say">Available<span class="head__more"> for projects and freelance work</span></span></p>
+    </div>
+    <nav class="head__nav" aria-label="Main">
+      <a class="pill" href="/projects">Projects</a>
+      <a class="pill" href="/#services" aria-current="true">Services</a>
+      <a class="pill" href="/about">About</a>
+    </nav>
+    <div class="head__end">
+      <details class="lang" data-lang>
+        <summary class="lang__btn pill" aria-label="Language: English">EN</summary>
+        <ul class="lang__list">
+          <li><a href="/services/web-design" aria-current="true" lang="en" hreflang="en">English <span class="lang__code">EN</span></a></li>
+          <li><a href="/nl/services/web-design" lang="nl" hreflang="nl">Nederlands <span class="lang__code">NL</span></a></li>
+        </ul>
+      </details>
+      <a class="reserve" href="/contact">
+        <span class="reserve__dot" aria-hidden="true"><svg class="arrow"><use href="#arrow"/></svg></span>
+        <span class="reserve__text"><span class="reserve__title">Reserve your spot</span> <span class="reserve__sub" data-booking>Only 1 spot left this month</span></span>
+      </a>
+      <button class="head__menu pill" type="button" data-menu-open aria-expanded="false" aria-controls="menu">Menu</button>
+    </div>
+  </div>
+</header>
+
+<!-- ═══ MOBILE MENU ═══ -->
+<div class="menu" id="menu" hidden>
+  <div class="menu__top">
+    <p class="head__avail"><span class="live" aria-hidden="true"></span><span class="head__say">Available<span class="head__more"> for projects and freelance work</span></span></p>
+    <button class="menu__close pill" type="button" data-menu-close>Close</button>
+  </div>
+  <nav class="menu__nav" aria-label="Main">
+    <a href="/">Home</a>
+    <a href="/projects">Projects</a>
+    <a href="/#services" aria-current="true">Services</a>
+    <a href="/about">About</a>
+    <a href="/contact">Contact</a>
+  </nav>
+  <div class="menu__foot">
+    <a class="reserve" href="/contact">
+      <span class="reserve__dot" aria-hidden="true"><svg class="arrow"><use href="#arrow"/></svg></span>
+      <span class="reserve__text"><span class="reserve__title">Reserve your spot</span> <span class="reserve__sub" data-booking>Only 1 spot left this month</span></span>
+    </a>
+    <p class="menu__lang"><a href="/services/web-design" aria-current="true" lang="en" hreflang="en">EN</a> <a href="/nl/services/web-design" lang="nl" hreflang="nl">NL</a></p>
+  </div>
+</div>
+
+<main id="main">
+
+  <!-- ═══ TITLE: the craft, a short introduction and the way in ═══ -->
+  <section class="svhead" data-snap>
+    <div class="svhead__grid">
+      <p class="svhead__label" data-type><a href="/#services">Services</a> <span aria-hidden="true">/</span> Web design</p>
+      <h1 class="h2 svhead__title" data-type>Web design. <br><span class="tone">Made on brand.</span></h1>
+      <p class="svhead__lead" data-type>Your website is often the first place people meet your brand. I design websites that look and feel like your brand, are clear to use on every screen and make it easy for visitors to take the next step. Landing pages, full websites and redesigns, for brands in Ghent and beyond.</p>
+      <div class="svhead__cta">
+        <a class="lineblock" href="/contact"><span>Book an intro call</span><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ TWO PROJECTS: a large one top left, a smaller one lower on the right ═══ -->
+  <section class="svwork" data-snap>
+    <div class="cards" data-cards>
+
+      <article class="card card--big card--l" data-tags="brand-identity web-design">
+        <a class="cellimg card__media" href="/works/shared-ground" data-view tabindex="-1" aria-hidden="true">
+          <video muted loop playsinline preload="none" poster="/img/posters/shared-ground-hero.jpg" data-from="2.7" data-loop src="/uploads/video/shared-ground-hero.mp4"></video>
+        </a>
+        <div class="card__cap">
+          <h3 class="card__title"><a href="/works/shared-ground">Shared Ground</a></h3>
+          <p class="card__sector">Urban walking community</p>
+          <p class="card__role">Brand identity, web design</p>
+        </div>
+      </article>
+
+      <article class="card card--small card--r" data-tags="web-design">
+        <a class="cellimg card__media" href="/works/food-and-fit" data-view tabindex="-1" aria-hidden="true">
+          <video muted loop playsinline preload="none" poster="/img/posters/foodandfit-website.jpg" data-from="0.6" data-loop src="/uploads/video/foodandfit-website.mp4"></video>
+        </a>
+        <div class="card__cap">
+          <h3 class="card__title"><a href="/works/food-and-fit">Food &amp; Fit</a></h3>
+          <p class="card__sector">Health and beauty studio</p>
+          <p class="card__role">Web design</p>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ═══ THE LONG READ: contents on the left (stays in view), the text on the right ═══ -->
+  <section class="svbody">
+    <div class="svbody__grid">
+      <nav class="svtoc" aria-label="On this page" data-toc>
+        <p class="svtoc__title">On this page</p>
+        <ol>
+          <li><a href="#what">Brand-led web design</a></li>
+          <li><a href="#good">What makes a good website</a></li>
+          <li><a href="#types">What I design</a></li>
+          <li><a href="#together">Brand and website</a></li>
+          <li><a href="#process">How I work</a></li>
+          <li><a href="#seo">Web design and SEO</a></li>
+          <li><a href="#cost">Timing and cost</a></li>
+        </ol>
+      </nav>
+      <article class="svart" data-stack>
+        <section class="svart__sec" id="what">
+          <h2>What is brand-led web design?</h2>
+<p>Plenty of websites look fine, but feel like anyone could own them. They are built from the same template, with the same layout and the same stock photos. Brand-led web design starts from the other end: from who you are.</p>
+<p>Every choice on the site comes from your brand identity: the colours, the typefaces, the way images are cropped, the tone of the copy and even the way things move. The result is a website people recognise as yours within a second, and one that feels like the same brand they met on Instagram, on your packaging or in your shop.</p>
+        </section>
+        <section class="svart__sec" id="good">
+          <h2>What makes a good website</h2>
+<p>A beautiful website that nobody can use doesn’t help anyone. A good website gets a few basics right.</p>
+<ul>
+<li><strong>Clear.</strong> Visitors understand within seconds what you do, who it’s for and what to do next.</li>
+<li><strong>Easy to use.</strong> A simple menu and a logical structure, so people find what they need without thinking.</li>
+<li><strong>Made for every screen.</strong> Most visitors arrive on a phone, so every page is designed for phone, tablet and desktop.</li>
+<li><strong>Fast and accessible.</strong> Light pages, readable text, enough contrast and buttons that are easy to tap.</li>
+<li><strong>Easy to find.</strong> A clear page structure, good headings and real content help search engines understand what you offer.</li>
+<li><strong>On brand.</strong> Every page feels like you, not like a template.</li>
+</ul>
+        </section>
+        <section class="svart__sec" id="types">
+          <h2>What I design</h2>
+<ul>
+<li><strong>Landing pages.</strong> One strong page for a launch, a campaign or a new product.</li>
+<li><strong>Full websites.</strong> A complete site for your business, with pages for your services, your work, your story and how to get in touch.</li>
+<li><strong>App and web app interfaces.</strong> Clear screens and flows for digital products, designed around how people really use them.</li>
+<li><strong>Redesigns.</strong> A fresh look and a clearer structure for a website that no longer fits your brand.</li>
+</ul>
+        </section>
+        <section class="svart__sec" id="together">
+          <h2>Why brand and website belong together</h2>
+<p>A website works best when it is designed together with the brand, or right after it. Then the site is not a translation of the identity, but a natural part of it.</p>
+<ul>
+<li>For <a href="/works/shared-ground">Shared Ground</a>, a walking community in Ghent, the website makes joining a walk feel easy and open, in the same bright, flowing style as the logo.</li>
+<li>For <a href="/works/tuinen-arnaud">Tuinen Arnaud</a>, a garden company near Ghent, the new website shows their services and projects clearly and makes it easy to get in touch.</li>
+</ul>
+<p>No brand identity yet, or does yours need work? Then it often makes sense to <a href="/services/brand-identity">design the identity</a> first, or both at the same time.</p>
+        </section>
+        <section class="svart__sec" id="process">
+          <h2>How I design a website</h2>
+<ol>
+<li><strong>Unpeel.</strong> We talk about your goals, your visitors and what the website needs to do. What should people feel, and what should they do next?</li>
+<li><strong>Structure.</strong> I map out the pages and the content, so the site has a clear, logical flow before anything is designed.</li>
+<li><strong>Design.</strong> I design the pages for phone, tablet and desktop, with your brand in every detail. You see exactly how the site will look before it is built.</li>
+<li><strong>Handoff.</strong> You get developer-ready design files with every detail in place. Need someone to build it? I can recommend developers I trust.</li>
+</ol>
+        </section>
+        <section class="svart__sec" id="seo">
+          <h2>Web design and SEO</h2>
+<p>Design alone won’t put you at the top of Google, but it makes a real difference. Search engines reward websites that are fast, clearly structured and full of useful content, and so do visitors.</p>
+<p>That’s why I design every page with a clear hierarchy: one main title, logical sections and headings that say what they are about. Pages stay light, texts stay readable and every page has a clear purpose. It gives your content the best possible start, whether people find you through Google or through a friend.</p>
+        </section>
+        <section class="svart__sec" id="cost">
+          <h2>How long it takes and what it costs</h2>
+<p>Every website is different, so every project gets its own quote. The cost depends on the number of pages, how much custom design is needed and whether we design your brand identity at the same time.</p>
+<p>Timing depends on the same things, and on how ready your texts and images are. Send me a short description of what you need and I’ll reply within 24 hours. After a short intro call you get a clear proposal with the planning and a fixed price.</p>
+        </section>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═══ QUESTIONS ═══ -->
+  <section class="svfaq" data-snap>
+    <div class="svfaq__grid">
+      <h2 class="h2" data-type>Questions, <br><span class="tone">answered.</span></h2>
+      <div class="svfaq__list">
+        <details class="faq">
+          <summary><span class="faq__q">Do you also build the website?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+          <p class="faq__a">I design the website and deliver developer-ready files, so building it is straightforward. If you need someone to build it, I can recommend developers I trust.</p>
+        </details>
+        <details class="faq">
+          <summary><span class="faq__q">Do I need a brand identity before a new website?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+          <p class="faq__a">Not always. If your identity is strong, I design the website around it. If it isn’t, it often makes sense to work on both together, so the website doesn’t have to make up for a weak brand.</p>
+        </details>
+        <details class="faq">
+          <summary><span class="faq__q">Will my website work on phones?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+          <p class="faq__a">Yes. Every page is designed for phone, tablet and desktop.</p>
+        </details>
+        <details class="faq">
+          <summary><span class="faq__q">Can you redesign my existing website?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+          <p class="faq__a">Yes. We look at what works and what doesn’t, then give the site a clearer structure and a look that fits your brand again.</p>
+        </details>
+        <details class="faq">
+          <summary><span class="faq__q">How much does a website cost?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+          <p class="faq__a">Every website gets its own quote, based on the number of pages and the amount of custom design. Send me a short description and I’ll reply within 24 hours.</p>
+        </details>
+        <details class="faq">
+          <summary><span class="faq__q">Does good web design help with SEO?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+          <p class="faq__a">Yes. A clear structure, good headings, fast pages and real content make it easier for search engines to understand what you offer.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ THE OTHER TWO CRAFTS ═══ -->
+  <section class="disc svnext" data-snap>
+    <div class="disc__intro">
+      <h2 class="h2" data-type>Other crafts.</h2>
+      <p class="disc__sub" data-type>Most brands need more than one.<br>They work best when they’re designed together.</p>
+    </div>
+    <ul class="disc__list">
+      <li>
+        <a class="disc__row inv" href="/services/brand-identity">
+          <span class="inv__inner">
+            <span class="disc__name">Brand identity</span>
+            <span class="disc__line">Logos and visual systems with character.</span>
+          </span>
+        </a>
+      </li>
+      <li>
+        <a class="disc__row inv" href="/services/packaging-design">
+          <span class="inv__inner">
+            <span class="disc__name">Packaging design</span>
+            <span class="disc__line">Packaging that earns its place on the shelf.</span>
+          </span>
+        </a>
+      </li>
+      <li>
+        <a class="disc__row inv" href="/services/ai-video">
+          <span class="inv__inner">
+            <span class="disc__name">AI video</span>
+            <span class="disc__line">Ads, videos and photos made with AI.</span>
+          </span>
+        </a>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ═══ RESERVE YOUR SPOT: centred, just above the footer ═══ -->
+  <div class="pagecta">
+    <a class="reserve reserve--lg" href="/contact">
+      <span class="reserve__dot" aria-hidden="true"><svg class="arrow"><use href="#arrow"/></svg></span>
+      <span class="reserve__text"><span class="reserve__title">Reserve your spot</span> <span class="reserve__sub" data-booking>Only 1 spot left this month</span></span>
+    </a>
+  </div>
+
+</main>
+
+<!-- ═══ FOOTER ═══ -->
+<footer class="foot">
+  <div class="foot__grid">
+    <a class="foot__cta" href="/contact">Let’s unpeel your brand.</a>
+    <p class="foot__kicker">Have something in mind?</p>
+    <nav class="foot__nav" aria-label="Footer">
+      <a class="cellink" href="/projects">Projects</a>
+      <a class="cellink" href="/#services" aria-current="true">Services</a>
+      <a class="cellink" href="/about">About</a>
+      <a class="cellink" href="/contact">Contact</a>
+    </nav>
+    <p class="foot__line"><span class="live" aria-hidden="true"></span><span class="head__say">Available<span class="head__more"> for projects and freelance work</span></span></p>
+    <a class="foot__book" href="/contact"><span>Start a project</span><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+    <a class="foot__mark" href="#top" aria-label="Unpeel, back to top">
+      <svg class="mark" viewBox="37.57 68.62 79.44 22.75" aria-hidden="true" data-assemble="foot">
+        <path d="M46.28,86.05c-4.81,0-8.71-3.91-8.71-8.71v-7.98h4.45v7.98c0,2.35,1.91,4.27,4.27,4.27s4.27-1.91,4.27-4.27v-7.98h4.45v7.98c0,4.81-3.91,8.71-8.71,8.71Z"/>
+        <path d="M72.59,85.34h-4.45v-7.98c0-2.35-1.91-4.27-4.27-4.27s-4.27,1.91-4.27,4.27v7.98h-4.45v-7.98c0-4.81,3.91-8.71,8.71-8.71s8.71,3.91,8.71,8.71v7.98Z"/>
+        <path d="M81.47,68.62c-4.81,0-8.71,3.91-8.71,8.71v14.04h4.45v-6.44c1.26.71,2.72,1.12,4.27,1.12,4.81,0,8.71-3.91,8.71-8.71s-3.91-8.71-8.71-8.71ZM81.47,81.61c-2.35,0-4.27-1.91-4.27-4.27s1.91-4.27,4.27-4.27,4.27,1.91,4.27,4.27-1.91,4.27-4.27,4.27Z"/>
+        <path d="M99.15,75.45h-3.86c.7-1.41,2.15-2.38,3.82-2.38v-4.45c-4.81,0-8.71,3.91-8.71,8.71s3.91,8.71,8.71,8.71v-4.45c-1.67,0-3.12-.97-3.82-2.38h3.86v-3.78Z"/>
+        <path d="M108.13,75.45h-3.86c.7-1.41,2.15-2.38,3.82-2.38v-4.45c-4.81,0-8.71,3.91-8.71,8.71s3.91,8.71,8.71,8.71v-4.45c-1.67,0-3.12-.97-3.82-2.38h3.86v-3.78Z"/>
+        <path d="M117.01,86.05c-4.81,0-8.71-3.91-8.71-8.71v-8.7h4.45v8.7c0,2.35,1.91,4.27,4.27,4.27v4.45Z"/>
+      </svg>
+    </a>
+    <p class="foot__legal">
+      <span>© 2026 Unpeel Design</span>
+      <span>Arnaud Boone, Ghent, Belgium</span>
+      <a href="tel:+32493547401">+32 493 54 74 01</a>
+      <span>VAT BE1036122524</span>
+      <a href="/privacy">Privacy</a>
+    </p>
+    <p class="foot__social">
+      <a href="https://www.instagram.com/unpeel.design" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.linkedin.com/in/arnaud-boone-95a8162b6" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://share.google/ScGtFEcQbVnz1keGX" target="_blank" rel="noopener">Google Maps</a>
+    </p>
+  </div>
+</footer>
+
+<!-- ═══ COOKIES: a small note at the bottom left. Google Analytics only loads after "Accept". ═══ -->
+<div class="cookie" data-cookie hidden role="region" aria-label="Cookies">
+  <p class="cookie__text">This site uses cookies to measure visits. <a href="/privacy">Privacy</a></p>
+  <div class="cookie__btns">
+    <button class="pill cookie__yes" type="button" data-cookie-yes>Accept</button>
+    <button class="pill" type="button" data-cookie-no>No thanks</button>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.26/dist/lenis.min.js"></script>
+<script src="/site.js"></script>
+</body>
+</html>

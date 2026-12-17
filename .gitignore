@@ -3,3 +3,6 @@
 node_modules/
 .env
 index-v1.html
+
+# Redesign preview (placeholder reviews, noindex): never commit
+redesign/

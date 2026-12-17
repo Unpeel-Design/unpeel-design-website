@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Webdesign in Gent: website laten ontwerpen · Unpeel</title>
+  <meta name="description" content="Website laten ontwerpen in Gent? Brand designer Arnaud Boone ontwerpt sites die aanvoelen als je merk, op elk scherm werken en bezoekers verder helpen.">
+  <meta name="theme-color" content="#f8f8f6">
+  <link rel="icon" href="/img/favicon/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="/img/favicon/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/img/favicon/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://api.fontshare.com">
+  <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap" rel="stylesheet">
+  <link rel="alternate" hreflang="en" href="https://unpeeldesign.com/services/web-design">
+  <link rel="alternate" hreflang="nl-BE" href="https://unpeeldesign.com/nl/services/web-design">
+  <link rel="alternate" hreflang="x-default" href="https://unpeeldesign.com/services/web-design">
+  <link rel="canonical" href="https://unpeeldesign.com/nl/services/web-design">
+  <meta name="robots" content="max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Unpeel Design">
+  <meta property="og:locale" content="nl_BE">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:title" content="Webdesign in Gent: website laten ontwerpen · Unpeel">
+  <meta property="og:description" content="Website laten ontwerpen in Gent? Brand designer Arnaud Boone ontwerpt sites die aanvoelen als je merk, op elk scherm werken en bezoekers verder helpen.">
+  <meta property="og:url" content="https://unpeeldesign.com/nl/services/web-design">
+  <meta property="og:image" content="https://unpeeldesign.com/img/posters/shared-ground-hero.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Webdesign in Gent: website laten ontwerpen · Unpeel">
+  <meta name="twitter:description" content="Website laten ontwerpen in Gent? Brand designer Arnaud Boone ontwerpt sites die aanvoelen als je merk, op elk scherm werken en bezoekers verder helpen.">
+  <meta name="twitter:image" content="https://unpeeldesign.com/img/posters/shared-ground-hero.jpg">
+  <link rel="stylesheet" href="/site.css">
+  <!-- Page change: wait until the page content is in before the new page opens -->
+  <link rel="expect" href="#main" blocking="render">
+  <script>
+    /* Measure the cell grid before first paint so nothing jumps. */
+    (function (d, w) {
+      var h = d.documentElement;
+      h.classList.add('js');
+      var reduce = w.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (!reduce) {
+        h.classList.add('js-motion');
+        w.setTimeout(function () { if (!w.gsap || !w.ScrollTrigger) h.classList.remove('js-motion'); }, 3500);
+        /* Coming from another page of the site (a link or the back button): the page itself
+           opens from the middle, so what is on screen is simply there, without a second animation. */
+        try {
+          var nav = w.performance.getEntriesByType('navigation')[0];
+          var type = nav ? nav.type : '';
+          var fromSite = !!d.referrer && new URL(d.referrer).origin === w.location.origin;
+          if (type !== 'reload' && (type === 'back_forward' || fromSite)) h.classList.add('is-internal');
+        } catch (e) {}
+        /* Every load opens from the middle. Between pages the browser does it (see PAGE CHANGE in the css);
+           on a first visit, a refresh, or in a browser without page transitions, the page does it itself. */
+        var open = function () { h.classList.remove('page-in'); void h.offsetWidth; h.classList.add('page-in'); };
+        if ('onpagereveal' in w) w.addEventListener('pagereveal', function (e) { if (!e.viewTransition) open(); });
+        else open();
+        h.addEventListener('animationend', function (e) { if (e.animationName === 'pageopen') h.classList.remove('page-in'); });
+      }
+      var oy = h.style.overflowY; h.style.overflowY = 'scroll';
+      var W = h.clientWidth; h.style.overflowY = oy;
+      var cols = w.matchMedia('(min-width: 1100px)').matches ? 24 : (w.matchMedia('(min-width: 700px)').matches ? 12 : 8);
+      var m = cols === 8 ? 0.5 : 1;
+      var cell = Math.min(72, Math.floor(W / (cols + 2 * m)));
+      h.style.setProperty('--cell', cell + 'px');
+      h.style.setProperty('--mx', Math.round((W - cols * cell) / 2) + 'px');
+    })(document, window);
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": "https://unpeeldesign.com/nl/services/web-design#service",
+      "name": "Web design",
+      "serviceType": "Web design",
+      "description": "Website laten maken? Arnaud Boone, freelance webdesigner in Gent, ontwerpt sites die aanvoelen als je merk, op elk scherm werken en bezoekers verder helpen.",
+      "url": "https://unpeeldesign.com/nl/services/web-design",
+      "provider": {
+        "@id": "https://unpeeldesign.com/#business"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Gent"
+        },
+        {
+          "@type": "Country",
+          "name": "België"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://unpeeldesign.com/nl/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Web design",
+          "item": "https://unpeeldesign.com/nl/services/web-design"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Bouw je de website ook?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ik ontwerp de website en lever bestanden die klaar zijn voor de developer, zodat het bouwen vlot verloopt. Zoek je iemand die de bouw op zich neemt? Dan kan ik je developers aanraden die ik vertrouw."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Heb ik een huisstijl nodig voor ik een nieuwe website laat maken?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Niet altijd. Is je huisstijl sterk, dan ontwerp ik de website daaromheen. Is dat niet zo, dan is het vaak slim om beide samen aan te pakken, zodat je website een zwak merk niet hoeft te compenseren."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Werkt mijn website ook op een gsm?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Elke pagina wordt ontworpen voor gsm, tablet en desktop."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kun je mijn bestaande website vernieuwen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. We bekijken wat werkt en wat niet, en geven de site daarna een duidelijkere structuur en een look die weer bij je merk past."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wat kost een website?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Elke website krijgt een eigen offerte, op basis van het aantal pagina’s en hoeveel maatwerk er in het ontwerp zit. Stuur me een korte beschrijving en ik antwoord binnen 24 uur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Helpt goed webdesign bij SEO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Een duidelijke structuur, goede titels, snelle pagina’s en echte inhoud maken het voor zoekmachines makkelijker om te begrijpen wat je aanbiedt."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body id="top">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 16 12"><path d="M0 6h14.5M9 1l5.5 5-5.5 5"/></symbol>
+  <symbol id="home" viewBox="0 0 20 20"><path d="M3 8.6 10 2.6l7 6V17H3z"/></symbol>
+</svg>
+
+
+<!-- ═══ HEADER ═══ -->
+<header class="head" id="head">
+  <div class="head__row">
+    <div class="head__start">
+      <a class="head__back pill" href="/nl/" aria-label="Homepage"><svg class="home" aria-hidden="true"><use href="#home"/></svg></a>
+      <p class="head__avail"><span class="live" aria-hidden="true"></span><span class="head__say">Beschikbaar<span class="head__more"> voor projecten en freelancewerk</span></span></p>
+    </div>
+    <nav class="head__nav" aria-label="Hoofdmenu">
+      <a class="pill" href="/nl/projects">Projecten</a>
+      <a class="pill" href="/nl/#services" aria-current="true">Diensten</a>
+      <a class="pill" href="/nl/about">Over mij</a>
+    </nav>
+    <div class="head__end">
+      <details class="lang" data-lang>
+        <summary class="lang__btn pill" aria-label="Taal: Nederlands">NL</summary>
+        <ul class="lang__list">
+          <li><a href="/services/web-design" lang="en" hreflang="en">English <span class="lang__code">EN</span></a></li>
+          <li><a href="/nl/services/web-design" aria-current="true" lang="nl" hreflang="nl">Nederlands <span class="lang__code">NL</span></a></li>
+        </ul>
+      </details>
+      <a class="reserve" href="/nl/contact">
+        <span class="reserve__dot" aria-hidden="true"><svg class="arrow"><use href="#arrow"/></svg></span>
+        <span class="reserve__text"><span class="reserve__title">Reserveer je plek</span> <span class="reserve__sub" data-booking>Nog 1 plek vrij deze maand</span></span>
+      </a>
+      <button class="head__menu pill" type="button" data-menu-open aria-expanded="false" aria-controls="menu">Menu</button>
+    </div>
+  </div>
+</header>
+
+<!-- ═══ MOBILE MENU ═══ -->
+<div class="menu" id="menu" hidden>
+  <div class="menu__top">
+    <p class="head__avail"><span class="live" aria-hidden="true"></span><span class="head__say">Beschikbaar<span class="head__more"> voor projecten en freelancewerk</span></span></p>
+    <button class="menu__close pill" type="button" data-menu-close>Sluiten</button>
+  </div>
+  <nav class="menu__nav" aria-label="Hoofdmenu">
+    <a href="/nl/">Home</a>
+    <a href="/nl/projects">Projecten</a>
+    <a href="/nl/#services" aria-current="true">Diensten</a>
+    <a href="/nl/about">Over mij</a>
+    <a href="/nl/contact">Contact</a>
+  </nav>
+  <div class="menu__foot">
+    <a class="reserve" href="/nl/contact">
+      <span class="reserve__dot" aria-hidden="true"><svg class="arrow"><use href="#arrow"/></svg></span>
+      <span class="reserve__text"><span class="reserve__title">Reserveer je plek</span> <span class="reserve__sub" data-booking>Nog 1 plek vrij deze maand</span></span>
+    </a>
+    <p class="menu__lang"><a href="/services/web-design" lang="en" hreflang="en">EN</a> <a href="/nl/services/web-design" aria-current="true" lang="nl" hreflang="nl">NL</a></p>
+  </div>
+</div>
+
+<main id="main">
+
+  <!-- ═══ TITLE: the craft, a short introduction and the way in ═══ -->
+  <section class="svhead" data-snap>
+    <div class="svhead__grid">
+      <p class="svhead__label" data-type><a href="/nl/#services">Diensten</a> <span aria-hidden="true">/</span> Web design</p>
+      <h1 class="h2 svhead__title" data-type>Web design. <br><span class="tone">Gemaakt voor jouw merk.</span></h1>
+      <p class="svhead__lead" data-type>Je website is vaak de eerste plek waar mensen kennismaken met je merk. Als webdesigner in Gent ontwerp ik websites die eruitzien en aanvoelen als je merk, op elk scherm makkelijk te gebruiken zijn en bezoekers vlot naar de volgende stap leiden. Landing pages, volledige websites en redesigns, voor merken in Gent en daarbuiten.</p>
+      <div class="svhead__cta">
+        <a class="lineblock" href="/nl/contact"><span>Plan een kennismakingsgesprek</span><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ TWO PROJECTS: a large one top left, a smaller one lower on the right ═══ -->
+  <section class="svwork" data-snap>
+    <div class="cards" data-cards>
+
+      <article class="card card--big card--l" data-tags="brand-identity web-design">
+        <a class="cellimg card__media" href="/nl/works/shared-ground" data-view tabindex="-1" aria-hidden="true">
+          <video muted loop playsinline preload="none" poster="/img/posters/shared-ground-hero.jpg" data-from="2.7" data-loop src="/uploads/video/shared-ground-hero.mp4"></video>
+        </a>
+        <div class="card__cap">
+          <h3 class="card__title"><a href="/nl/works/shared-ground">Shared Ground</a></h3>
+          <p class="card__sector">Wandelcommunity in de stad</p>
+          <p class="card__role">Brand identity, webdesign</p>
+        </div>
+      </article>
+
+      <article class="card card--small card--r" data-tags="web-design">
+        <a class="cellimg card__media" href="/nl/works/food-and-fit" data-view tabindex="-1" aria-hidden="true">
+          <video muted loop playsinline preload="none" poster="/img/posters/foodandfit-website.jpg" data-from="0.6" data-loop src="/uploads/video/foodandfit-website.mp4"></video>
+        </a>
+        <div class="card__cap">
+          <h3 class="card__title"><a href="/nl/works/food-and-fit">Food &amp; Fit</a></h3>
+          <p class="card__sector">Gezondheids- en beautystudio</p>
+          <p class="card__role">Web design</p>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ═══ THE LONG READ: contents on the left (stays in view), the text on the right ═══ -->
+  <section class="svbody">
+    <div class="svbody__grid">
+      <nav class="svtoc" aria-label="Op deze pagina" data-toc>
+        <p class="svtoc__title">Op deze pagina</p>
+        <ol>
+          <li><a href="#what">Merkgedreven webdesign</a></li>
+          <li><a href="#good">Wat een website goed maakt</a></li>
+          <li><a href="#types">Wat ik ontwerp</a></li>
+          <li><a href="#together">Merk en website</a></li>
+          <li><a href="#process">Hoe ik werk</a></li>
+          <li><a href="#seo">Webdesign en SEO</a></li>
+          <li><a href="#cost">Timing en prijs</a></li>
+        </ol>
+      </nav>
+      <article class="svart" data-stack>
+        <section class="svart__sec" id="what">
+          <h2>Wat is merkgedreven webdesign?</h2>
+<p>Veel websites zien er prima uit, maar voelen aan alsof ze van iedereen kunnen zijn. Ze zijn gebouwd op hetzelfde template, met dezelfde layout en dezelfde stockfoto’s. Merkgedreven webdesign pakt het andersom aan en vertrekt vanuit wie jij bent.</p>
+<p>Elke keuze op de site komt uit je huisstijl: de kleuren, de lettertypes, de manier waarop beelden bijgesneden worden, de toon van de teksten en zelfs de manier waarop dingen bewegen. Het resultaat is een website die mensen binnen een seconde als de jouwe herkennen, en die aanvoelt als hetzelfde merk dat ze op Instagram, op je verpakking of in je zaak leerden kennen.</p>
+        </section>
+        <section class="svart__sec" id="good">
+          <h2>Wat een website goed maakt</h2>
+<p>Aan een mooie website die niemand kan gebruiken, heeft niemand iets. Een goede website doet een paar basisdingen gewoon goed.</p>
+<ul>
+<li><strong>Duidelijk.</strong> Bezoekers snappen binnen enkele seconden wat je doet, voor wie het is en wat ze daarna moeten doen.</li>
+<li><strong>Makkelijk in gebruik.</strong> Een eenvoudig menu en een logische structuur, zodat mensen zonder nadenken vinden wat ze zoeken.</li>
+<li><strong>Gemaakt voor elk scherm.</strong> De meeste bezoekers komen binnen via hun gsm, dus elke pagina wordt ontworpen voor gsm, tablet en desktop.</li>
+<li><strong>Snel en toegankelijk.</strong> Lichte pagina’s, leesbare tekst, genoeg contrast en knoppen die makkelijk aan te tikken zijn.</li>
+<li><strong>Makkelijk te vinden.</strong> Een duidelijke paginastructuur, goede titels en echte inhoud helpen zoekmachines begrijpen wat je aanbiedt.</li>
+<li><strong>Trouw aan je merk.</strong> Elke pagina voelt aan als jij, niet als een template.</li>
+</ul>
+        </section>
+        <section class="svart__sec" id="types">
+          <h2>Wat ik ontwerp</h2>
+<ul>
+<li><strong>Landing pages.</strong> Eén sterke pagina voor een lancering, een campagne of een nieuw product.</li>
+<li><strong>Volledige websites.</strong> Een complete site voor je zaak, met pagina’s over je diensten, je werk, je verhaal en hoe mensen contact met je opnemen.</li>
+<li><strong>Interfaces voor apps en webapps.</strong> Heldere schermen en flows voor digitale producten, ontworpen vanuit hoe mensen ze echt gebruiken.</li>
+<li><strong>Redesigns.</strong> Een frisse look en een duidelijkere structuur voor een website die niet meer bij je merk past.</li>
+</ul>
+        </section>
+        <section class="svart__sec" id="together">
+          <h2>Waarom merk en website samenhoren</h2>
+<p>Een website werkt het best als hij samen met het merk ontworpen wordt, of er meteen na. Dan is de site geen vertaling van de huisstijl, maar er een natuurlijk onderdeel van.</p>
+<ul>
+<li>Voor <a href="/nl/works/shared-ground">Shared Ground</a>, een wandelcommunity in Gent, maakt de website het makkelijk en laagdrempelig om mee te wandelen, in dezelfde heldere, vloeiende stijl als het logo.</li>
+<li>Voor <a href="/nl/works/tuinen-arnaud">Tuinen Arnaud</a>, een tuinaannemer vlak bij Gent, toont de nieuwe website de diensten en projecten overzichtelijk en is contact opnemen heel eenvoudig.</li>
+</ul>
+<p>Nog geen huisstijl, of is die van jou aan een opfrisbeurt toe? Dan is het vaak slim om eerst <a href="/nl/services/brand-identity">je huisstijl te ontwerpen</a>, of beide tegelijk aan te pakken.</p>
+        </section>
+        <section class="svart__sec" id="process">
+          <h2>Hoe ik een website ontwerp</h2>
+<ol>
+<li><strong>Workshop.</strong> We praten over je doelen, je bezoekers en wat de website moet doen. Wat moeten mensen voelen, en wat moeten ze daarna doen?</li>
+<li><strong>Structureren.</strong> Ik breng de pagina’s en de inhoud in kaart, zodat de site een heldere, logische opbouw heeft nog voor er iets ontworpen wordt.</li>
+<li><strong>Ontwerpen.</strong> Ik ontwerp de pagina’s voor gsm, tablet en desktop, met je merk in elk detail. Je ziet precies hoe de site eruit zal zien, nog voor hij gebouwd wordt.</li>
+<li><strong>Overdragen.</strong> Je krijgt ontwerpbestanden die klaar zijn voor de developer, met elk detail op zijn plaats. Zoek je iemand om de site te bouwen? Dan kan ik je developers aanraden die ik vertrouw.</li>
+</ol>
+        </section>
+        <section class="svart__sec" id="seo">
+          <h2>Webdesign en SEO</h2>
+<p>Design alleen brengt je niet bovenaan in Google, maar het maakt wel een echt verschil. Zoekmachines belonen websites die snel zijn, duidelijk gestructureerd en vol nuttige inhoud. Bezoekers trouwens ook.</p>
+<p>Daarom ontwerp ik elke pagina met een duidelijke hiërarchie: één hoofdtitel, logische secties en tussentitels die zeggen waar het over gaat. Pagina’s blijven licht, teksten blijven leesbaar en elke pagina heeft een duidelijk doel. Zo krijgt je inhoud de best mogelijke start, of mensen je nu via Google vinden of via een vriend.</p>
+        </section>
+        <section class="svart__sec" id="cost">
+          <h2>Hoelang het duurt en wat het kost</h2>
+<p>Elke website is anders, dus elk project krijgt een eigen offerte. De prijs hangt af van het aantal pagina’s, hoeveel maatwerk er in het ontwerp nodig is en of we tegelijk je huisstijl ontwerpen.</p>
+<p>De timing hangt af van dezelfde dingen, en van hoe ver je teksten en beelden al klaar zijn. Stuur me een korte beschrijving van wat je nodig hebt en ik antwoord binnen 24 uur. Na een kort kennismakingsgesprek krijg je een helder voorstel met de planning en een vaste prijs.</p>
+        </section>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═══ QUESTIONS ═══ -->
+  <section class="svfaq" data-snap>
+    <div class="svfaq__grid">
+      <h2 class="h2" data-type>Vragen, <br><span class="tone">beantwoord.</span></h2>
+      <div class="svfaq__list">
+        <details class="faq">
+          <summary><span class="faq__q">Bouw je de website ook?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+          <p class="faq__a">Ik ontwerp de website en lever bestanden die klaar zijn voor de developer, zodat het bouwen vlot verloopt. Zoek je iemand die de bouw op zich neemt? Dan kan ik je developers aanraden die ik vertrouw.</p>
+        </details>
+        <details class="faq">
+          <summary><span class="faq__q">Heb ik een huisstijl nodig voor ik een nieuwe website laat maken?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+          <p class="faq__a">Niet altijd. Is je huisstijl sterk, dan ontwerp ik de website daaromheen. Is dat niet zo, dan is het vaak slim om beide samen aan te pakken, zodat je website een zwak merk niet hoeft te compenseren.</p>
+        </details>
+        <details class="faq">
+          <summary><span class="faq__q">Werkt mijn website ook op een gsm?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+          <p class="faq__a">Ja. Elke pagina wordt ontworpen voor gsm, tablet en desktop.</p>
+        </details>
+        <details class="faq">
+          <summary><span class="faq__q">Kun je mijn bestaande website vernieuwen?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+          <p class="faq__a">Ja. We bekijken wat werkt en wat niet, en geven de site daarna een duidelijkere structuur en een look die weer bij je merk past.</p>
+        </details>
+        <details class="faq">
+          <summary><span class="faq__q">Wat kost een website?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+          <p class="faq__a">Elke website krijgt een eigen offerte, op basis van het aantal pagina’s en hoeveel maatwerk er in het ontwerp zit. Stuur me een korte beschrijving en ik antwoord binnen 24 uur.</p>
+        </details>
+        <details class="faq">
+          <summary><span class="faq__q">Helpt goed webdesign bij SEO?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+          <p class="faq__a">Ja. Een duidelijke structuur, goede titels, snelle pagina’s en echte inhoud maken het voor zoekmachines makkelijker om te begrijpen wat je aanbiedt.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ THE OTHER TWO CRAFTS ═══ -->
+  <section class="disc svnext" data-snap>
+    <div class="disc__intro">
+      <h2 class="h2" data-type>Andere diensten.</h2>
+      <p class="disc__sub" data-type>De meeste merken hebben er meer dan één nodig.<br>Ze werken het best als ze samen ontworpen zijn.</p>
+    </div>
+    <ul class="disc__list">
+      <li>
+        <a class="disc__row inv" href="/nl/services/brand-identity">
+          <span class="inv__inner">
+            <span class="disc__name">Brand identity</span>
+            <span class="disc__line">Logo’s en visuele systemen met karakter.</span>
+          </span>
+        </a>
+      </li>
+      <li>
+        <a class="disc__row inv" href="/nl/services/packaging-design">
+          <span class="inv__inner">
+            <span class="disc__name">Packaging design</span>
+            <span class="disc__line">Verpakkingen die hun plek in het schap verdienen.</span>
+          </span>
+        </a>
+      </li>
+      <li>
+        <a class="disc__row inv" href="/nl/services/ai-video">
+          <span class="inv__inner">
+            <span class="disc__name">AI video</span>
+            <span class="disc__line">Advertenties, video’s en foto’s gemaakt met AI.</span>
+          </span>
+        </a>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ═══ RESERVE YOUR SPOT: centred, just above the footer ═══ -->
+  <div class="pagecta">
+    <a class="reserve reserve--lg" href="/nl/contact">
+      <span class="reserve__dot" aria-hidden="true"><svg class="arrow"><use href="#arrow"/></svg></span>
+      <span class="reserve__text"><span class="reserve__title">Reserveer je plek</span> <span class="reserve__sub" data-booking>Nog 1 plek vrij deze maand</span></span>
+    </a>
+  </div>
+
+</main>
+
+<!-- ═══ FOOTER ═══ -->
+<footer class="foot">
+  <div class="foot__grid">
+    <a class="foot__cta" lang="en" href="/nl/contact">Let’s unpeel your brand.</a>
+    <p class="foot__kicker">Heb je iets in gedachten?</p>
+    <nav class="foot__nav" aria-label="Footer">
+      <a class="cellink" href="/nl/projects">Projecten</a>
+      <a class="cellink" href="/nl/#services" aria-current="true">Diensten</a>
+      <a class="cellink" href="/nl/about">Over mij</a>
+      <a class="cellink" href="/nl/contact">Contact</a>
+    </nav>
+    <p class="foot__line"><span class="live" aria-hidden="true"></span><span class="head__say">Beschikbaar<span class="head__more"> voor projecten en freelancewerk</span></span></p>
+    <a class="foot__book" href="/nl/contact"><span>Start een project</span><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+    <a class="foot__mark" href="#top" aria-label="Unpeel, terug naar boven">
+      <svg class="mark" viewBox="37.57 68.62 79.44 22.75" aria-hidden="true" data-assemble="foot">
+        <path d="M46.28,86.05c-4.81,0-8.71-3.91-8.71-8.71v-7.98h4.45v7.98c0,2.35,1.91,4.27,4.27,4.27s4.27-1.91,4.27-4.27v-7.98h4.45v7.98c0,4.81-3.91,8.71-8.71,8.71Z"/>
+        <path d="M72.59,85.34h-4.45v-7.98c0-2.35-1.91-4.27-4.27-4.27s-4.27,1.91-4.27,4.27v7.98h-4.45v-7.98c0-4.81,3.91-8.71,8.71-8.71s8.71,3.91,8.71,8.71v7.98Z"/>
+        <path d="M81.47,68.62c-4.81,0-8.71,3.91-8.71,8.71v14.04h4.45v-6.44c1.26.71,2.72,1.12,4.27,1.12,4.81,0,8.71-3.91,8.71-8.71s-3.91-8.71-8.71-8.71ZM81.47,81.61c-2.35,0-4.27-1.91-4.27-4.27s1.91-4.27,4.27-4.27,4.27,1.91,4.27,4.27-1.91,4.27-4.27,4.27Z"/>
+        <path d="M99.15,75.45h-3.86c.7-1.41,2.15-2.38,3.82-2.38v-4.45c-4.81,0-8.71,3.91-8.71,8.71s3.91,8.71,8.71,8.71v-4.45c-1.67,0-3.12-.97-3.82-2.38h3.86v-3.78Z"/>
+        <path d="M108.13,75.45h-3.86c.7-1.41,2.15-2.38,3.82-2.38v-4.45c-4.81,0-8.71,3.91-8.71,8.71s3.91,8.71,8.71,8.71v-4.45c-1.67,0-3.12-.97-3.82-2.38h3.86v-3.78Z"/>
+        <path d="M117.01,86.05c-4.81,0-8.71-3.91-8.71-8.71v-8.7h4.45v8.7c0,2.35,1.91,4.27,4.27,4.27v4.45Z"/>
+      </svg>
+    </a>
+    <p class="foot__legal">
+      <span>© 2026 Unpeel Design</span>
+      <span>Arnaud Boone, Gent, België</span>
+      <a href="tel:+32493547401">+32 493 54 74 01</a>
+      <span>Btw BE1036122524</span>
+      <a href="/nl/privacy">Privacy</a>
+    </p>
+    <p class="foot__social">
+      <a href="https://www.instagram.com/unpeel.design" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.linkedin.com/in/arnaud-boone-95a8162b6" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://share.google/ScGtFEcQbVnz1keGX" target="_blank" rel="noopener">Google Maps</a>
+    </p>
+  </div>
+</footer>
+
+<!-- ═══ COOKIES: a small note at the bottom left. Google Analytics only loads after "Accept". ═══ -->
+<div class="cookie" data-cookie hidden role="region" aria-label="Cookies">
+  <p class="cookie__text">Deze site gebruikt cookies om bezoeken te meten. <a href="/nl/privacy">Privacy</a></p>
+  <div class="cookie__btns">
+    <button class="pill cookie__yes" type="button" data-cookie-yes>Accepteren</button>
+    <button class="pill" type="button" data-cookie-no>Nee, bedankt</button>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.26/dist/lenis.min.js"></script>
+<script src="/site.js"></script>
+</body>
+</html>

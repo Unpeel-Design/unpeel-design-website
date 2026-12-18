@@ -136,6 +136,15 @@
     }
   }
 
+  /* ── Language: a click on EN / NL is remembered in this browser (unpeel_lang), so the English
+     homepage never sends this visitor to Dutch against their choice (see the script in its head) ── */
+  d.addEventListener('click', (e) => {
+    const a = e.target.closest && e.target.closest('a[hreflang]');
+    if (a) { try { w.localStorage.setItem('unpeel_lang', a.hreflang.slice(0, 2)); } catch (err) {} }
+  });
+  let landingRef = '';
+  try { landingRef = w.sessionStorage.getItem('unpeel_ref') || ''; w.sessionStorage.removeItem('unpeel_ref'); } catch (e) {}
+
   /* ── Cookies: a small note at the bottom left ──
      Google Analytics only loads after "Accept". The choice is kept in this browser, under the same
      name as on the old site, so someone who already chose there is not asked again. */
@@ -152,7 +161,7 @@
       w.dataLayer = w.dataLayer || [];
       w.gtag = function () { w.dataLayer.push(arguments); };
       w.gtag('js', new Date());
-      w.gtag('config', GA);
+      w.gtag('config', GA, landingRef ? { page_referrer: landingRef } : {});
     };
     let choice = null;
     try { choice = w.localStorage.getItem(KEY); } catch (e) {}

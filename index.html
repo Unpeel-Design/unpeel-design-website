@@ -2,10 +2,23 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <script>
+  (function () {
+    try {
+      var r = document.referrer, own = r.indexOf(location.origin + "/") === 0, pick = localStorage.getItem("unpeel_lang");
+      var first = ((navigator.languages && navigator.languages[0]) || navigator.language || "").toLowerCase();
+      if (own || pick === "en" || (pick !== "nl" && !/^nl(-|$)/.test(first))) return;
+      sessionStorage.setItem("unpeel_ref", r);
+      location.replace("/nl/" + location.search + location.hash);
+    } catch (e) {}
+  })();
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Freelance brand designer in Ghent · Unpeel Design</title>
   <meta name="description" content="Unpeel Design is Arnaud Boone, freelance brand designer in Ghent. Brand identity, web design, packaging and AI video for startups and growing brands.">
   <meta name="theme-color" content="#f8f8f6">
+  <link rel="icon" href="/img/favicon/favicon-96.png" sizes="96x96" type="image/png">
+  <link rel="icon" href="/img/favicon/favicon-192.png" sizes="192x192" type="image/png">
   <link rel="icon" href="/img/favicon/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="icon" href="/img/favicon/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/img/favicon/apple-touch-icon.png">
